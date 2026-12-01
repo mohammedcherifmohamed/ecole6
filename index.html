@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MI Recruiting – Professionnels de santé internationaux pour l’Allemagne</title>
+<meta name="description" content="MI Recruiting met en relation des professionnels de santé, médecins, apprentis et travailleurs qualifiés internationaux avec des établissements et entreprises en Allemagne.">
+<style>
+@font-face{font-family:'Bricolage Grotesque';src:url('fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Figtree';src:url('fonts/figtree-latin-wght-normal.woff2') format('woff2');font-weight:300 900;font-display:swap}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#e8dfd8}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.4"></script>
+<style type="text/tailwindcss">
+@theme{
+  --color-navy:#11162C; --color-navy-deep:#090C19; --color-sunflower:#EAAE40;
+  --color-orange:#DE722A; --color-raspberry:#C02A4D; --color-mist:#d4cfcb;
+  --color-paper:#e8dfd8; --color-ink:#11162C; --color-muted:#4A5168; --color-line:#D8DCE8;
+  --font-display:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;
+  --font-sans:'Figtree',ui-sans-serif,system-ui,sans-serif;
+}
+@layer base{
+  body{font-family:var(--font-sans);color:var(--color-ink);-webkit-font-smoothing:antialiased}
+  :focus-visible{outline:2px solid var(--color-navy);outline-offset:2px}
+  button{cursor:pointer}
+}
+@layer components{
+  .langbtn{color:var(--color-ink)}
+  .langbtn[aria-pressed="true"]{background:var(--color-navy);color:#e8dfd8}
+  .navlink[aria-current="page"]{color:var(--color-navy);box-shadow:inset 0 -3px 0 var(--color-orange)}
+  .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero-pic{animation:grow 1.1s cubic-bezier(.2,.7,.2,1) .15s both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{clip-path:inset(35% 0 0 0);opacity:0}to{clip-path:inset(0 0 0 0);opacity:1}}
+  @media (prefers-reduced-motion:reduce){.rise,.hero-pic{animation:none}}
+  .legal{overflow-wrap:anywhere;hyphens:auto}
+  .legal h2{font-family:var(--font-display);font-weight:700;font-size:1.6rem;line-height:1.2;color:var(--color-navy);margin-top:3rem}
+  .legal h3{font-weight:700;font-size:1.15rem;color:var(--color-ink);margin-top:1.75rem}
+  .legal p,.legal li{font-size:1.05rem;line-height:1.75}
+  .legal p{margin-top:.8rem}
+  .legal ul,.legal ol{margin-top:.8rem;padding-left:1.4rem}
+  .legal ul{list-style:disc} .legal ol{list-style:decimal}
+  .legal li{margin-top:.35rem}
+  .legal a{color:var(--color-raspberry);text-decoration:underline}
+}
+</style>
+</head>
+<body class="bg-paper">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-sunflower focus:px-4 focus:py-2 focus:font-semibold focus:text-navy">Aller au contenu</a>
+
+<header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex h-16 items-center justify-between gap-6">
+    <a href="index.html" class="flex shrink-0 items-center rounded focus-visible:outline-2 focus-visible:outline-navy" aria-label="MI Recruiting">
+      <img src="images/logo.jpeg" alt="MI Recruiting" class="h-11 sm:h-12 w-auto object-contain">
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Navigation principale">
+              <a href="unternehmen.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Entreprises
+        </a>
+              <a href="bewerber.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Candidats
+        </a>
+              <a href="aerzte.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Médecins &amp; cliniques
+        </a>
+              <a href="academy.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Moay Academy
+        </a>
+              <a href="ueber-uns.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          À propos
+        </a>
+          </nav>
+
+    <div class="flex items-center gap-3">
+      <div class="flex overflow-hidden rounded-full border border-line text-sm font-semibold" role="group" aria-label="Langue">
+                  <a href="index.html"
+             class="langbtn px-3 py-1.5"
+             aria-pressed="true">
+            FR
+          </a>
+                  <a href="de/index.html"
+             class="langbtn px-3 py-1.5"
+             aria-pressed="false">
+            DE
+          </a>
+              </div>
+
+      <a href="kontakt.html"
+                  class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy max-lg:hidden !py-2">
+        Contact
+      </a>
+
+      <button type="button" id="menu-btn" class="grid size-10 place-items-center rounded-lg border border-line lg:hidden" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" class="size-6 text-navy" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="menu" class="hidden border-t border-line bg-paper lg:hidden" aria-label="Menu mobile">
+    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col py-3 text-lg">
+              <a href="unternehmen.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Entreprises
+        </a>
+              <a href="bewerber.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Candidats
+        </a>
+              <a href="aerzte.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Médecins &amp; cliniques
+        </a>
+              <a href="academy.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Moay Academy
+        </a>
+              <a href="ueber-uns.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          À propos
+        </a>
+            <a href="kontakt.html"
+                  class="py-3 font-semibold text-navy">
+        Contact
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="overflow-hidden bg-paper">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid items-center gap-12 pb-16 pt-10 sm:pt-16 lg:grid-cols-12 lg:pb-24">
+    <div class="rise lg:col-span-7">
+      <h1 class="font-display text-4xl font-bold leading-[1.06] tracking-tight text-navy text-balance sm:text-6xl">Les soins ne connaissent pas de frontières – nous apportons des professionnels de santé internationaux en Allemagne.</h1>
+      <p class="mt-6 max-w-xl text-xl leading-relaxed text-ink">Vous cherchez du personnel infirmier qualifié ? Vous êtes au bon endroit.</p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy" href="unternehmen.html">Trouver du personnel</a>
+        <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-sunflower text-navy hover:bg-orange hover:text-white focus-visible:outline-navy" href="bewerber.html">Travailler en Allemagne</a>
+      </div>
+    </div>
+    <div class="hero-pic mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
+      <div class="relative aspect-[5/4.2]">
+        <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-t-full border-2 border-orange" aria-hidden="true"></div>
+        <div class="relative h-full overflow-hidden rounded-t-full bg-mist">
+          <img src="images/hero-team.jpg" alt="Infirmiers, médecins, cuisiniers et artisans devant la porte de Brandebourg" class="h-full w-full object-cover" decoding="async">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-navy py-16 text-white sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid gap-10 lg:grid-cols-12">
+    <div class="lg:col-span-6">
+      <h2 class="font-display text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl">D’ici 2035, il est prévu qu’il manque plus de 490 000 infirmières et infirmiers.</h2>
+    </div>
+    <div class="space-y-5 text-lg leading-relaxed text-white/85 lg:col-span-6">
+      <p>La pénurie de main-d’œuvre qualifiée dans le système de santé allemand est alarmante.</p>
+      <p>Cette lacune ne peut être comblée par le seul personnel national.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <div class="grid gap-10 lg:grid-cols-12">
+      <div class="lg:col-span-6">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance">Bienvenue chez MI Recruiting – nous construisons des ponts</h2>
+      </div>
+      <div class="lg:col-span-6 space-y-5">
+        <p class="text-lg leading-relaxed text-ink">Nous mettons en relation des professionnels qualifiés de l’étranger avec les établissements de santé en Allemagne.</p>
+        <p class="font-semibold text-ink">Notre offre de placement</p>
+        <ul class="flex flex-wrap gap-2.5">
+                      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Infirmiers et infirmières</li>
+                      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Médecins</li>
+                      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Personnel médical spécialisé</li>
+                      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Professionnels de la restauration et de l’hôtellerie</li>
+                      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Autres métiers</li>
+                  </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-mist py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance max-w-2xl">Notre priorité</h2>
+    <div class="mt-10 grid gap-8 md:grid-cols-3">
+              <div class="border-t-4 border-orange pt-5">
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Sélection ciblée</h3>
+          <p class="mt-3 text-lg leading-relaxed text-ink">Nous veillons particulièrement aux compétences professionnelles et aux qualités personnelles des candidats.</p>
+        </div>
+              <div class="border-t-4 border-orange pt-5">
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Préparation linguistique</h3>
+          <p class="mt-3 text-lg leading-relaxed text-ink">Notre propre école de langues prépare les candidats à la vie professionnelle en Allemagne – jusqu’au niveau B2 minimum.</p>
+        </div>
+              <div class="border-t-4 border-orange pt-5">
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Intégration professionnelle</h3>
+          <p class="mt-3 text-lg leading-relaxed text-ink">Nous accompagnons de la reconnaissance des diplômes à l’arrivée, puis jusqu’à l’intégration dans le quotidien professionnel.</p>
+        </div>
+          </div>
+  </div>
+</section>
+
+<section class="py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance max-w-2xl">Que souhaitez-vous faire ?</h2>
+    <div class="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+              <a href="unternehmen.html" class="group block  rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
+          <div class="overflow-hidden rounded-t-full bg-mist">
+            <img src="images/business.jpg" alt="Poignée de main entre deux professionnels" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+          </div>
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Pour les entreprises</h3>
+          <p class="mt-2 leading-relaxed text-muted">Trouvez des professionnels et des apprentis. Nous gérons reconnaissance, visa et arrivée.</p>
+        </a>
+              <a href="bewerber.html" class="group block lg:mt-12 rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
+          <div class="overflow-hidden rounded-t-full bg-mist">
+            <img src="images/nurses-ward.jpg" alt="Infirmiers au chevet d’un patient" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+          </div>
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Pour les candidats</h3>
+          <p class="mt-2 leading-relaxed text-muted">Emploi ou apprentissage en Allemagne – nous vous accompagnons de la candidature à l’arrivée.</p>
+        </a>
+              <a href="aerzte.html" class="group block  rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
+          <div class="overflow-hidden rounded-t-full bg-mist">
+            <img src="images/doctors.png" alt="Équipe de médecins" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+          </div>
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Médecins &amp; cliniques</h3>
+          <p class="mt-2 leading-relaxed text-muted">Recrutement de médecins étrangers pour les cliniques et les hôpitaux.</p>
+        </a>
+              <a href="academy.html" class="group block lg:mt-12 rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
+          <div class="overflow-hidden rounded-t-full bg-mist">
+            <img src="images/classroom.jpg" alt="Cours de langue en classe" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
+          </div>
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Moay Academy</h3>
+          <p class="mt-2 leading-relaxed text-muted">L’allemand de A1 à B2 – en présentiel en Algérie et en ligne.</p>
+        </a>
+          </div>
+  </div>
+</section>
+
+<section class="bg-sunflower py-16 sm:py-20">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid items-center gap-8 md:grid-cols-12">
+    <div class="md:col-span-7">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance">Vous avez des questions ou des souhaits spécifiques ?</h2>
+      <p class="text-lg leading-relaxed text-navy/90 mt-4 max-w-prose">Faites-nous part de vos besoins en personnel et nous vous contacterons rapidement avec des solutions sur mesure.</p>
+    </div>
+    <div class="flex flex-wrap gap-3 md:col-span-5 md:justify-end">
+      <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy" href="kontakt.html">Nous contacter</a>
+      <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 border-2 border-navy text-navy hover:bg-navy hover:text-white focus-visible:outline-navy" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-navy text-white/85">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <p class="font-display text-2xl font-bold text-white">MI Recruiting</p>
+      <p class="mt-3 max-w-sm leading-relaxed">Nous construisons des ponts entre les entreprises et les professionnels qualifiés d’Allemagne et de l’étranger.</p>
+    </div>
+
+    <div class="md:col-span-3">
+      <p class="font-semibold text-white">Pages</p>
+      <ul class="mt-3 space-y-2">
+                  <li><a class="hover:text-sunflower" href="unternehmen.html">Entreprises</a></li>
+                  <li><a class="hover:text-sunflower" href="bewerber.html">Candidats</a></li>
+                  <li><a class="hover:text-sunflower" href="aerzte.html">Médecins &amp; cliniques</a></li>
+                  <li><a class="hover:text-sunflower" href="academy.html">Moay Academy</a></li>
+                  <li><a class="hover:text-sunflower" href="ueber-uns.html">À propos</a></li>
+                  <li><a class="hover:text-sunflower" href="kontakt.html">Contact</a></li>
+              </ul>
+    </div>
+
+    <div class="md:col-span-4">
+      <p class="font-semibold text-white">Contact</p>
+      <ul class="mt-3 space-y-2">
+        <li><a class="hover:text-sunflower" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></li>
+        <li><a class="hover:text-sunflower" href="tel:+4915511311390">+49 15511311390</a></li>
+        <li>Arthur Gruber Str 74, 71065 Sindelfingen</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-white/15">
+    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col gap-3 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+      <p>© <span id="year">2026</span> MI Recruiting · Propriétaire : Mohammed Selmet</p>
+      <p class="flex gap-5">
+        <a class="hover:text-sunflower" href="impressum.html">Impressum</a>
+        <a class="hover:text-sunflower" href="datenschutz.html">Confidentialité</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var mb=document.getElementById('menu-btn'),menu=document.getElementById('menu');
+  if(mb&&menu){mb.addEventListener('click',function(){var open=menu.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',String(open));});}
+  var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
+
+  var formStrings={"aria_label":"Formulaire de contact","name":"Nom","company":"Entreprise","email":"E-mail","phone":"T\u00e9l\u00e9phone","message":"Message","privacy_prefix":"J\u2019ai lu la","privacy_link":"politique de confidentialit\u00e9","privacy_suffix":"et j\u2019accepte le traitement de mes donn\u00e9es. *","submit":"Envoyer la demande","error_required":"Veuillez remplir tous les champs obligatoires (*) et accepter la politique de confidentialit\u00e9.","success_mailto":"Votre application e-mail s\u2019est ouverte. Envoyez le message pour finaliser la demande.","mail_subject_prefix":"Demande de personnel \u2013 ","mail_label_name":"Nom : ","mail_label_company":"Entreprise : ","mail_label_email":"E-mail : ","mail_label_phone":"T\u00e9l\u00e9phone : "};
+  document.querySelectorAll('form[data-mailform]').forEach(function(f){
+    var status=f.querySelector('.form-status');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!f.checkValidity()){
+        f.reportValidity();
+        status.className='form-status text-base font-medium text-raspberry';
+        status.textContent=formStrings.error_required;
+        return;
+      }
+      var d=new FormData(f);
+      var subject=formStrings.mail_subject_prefix+(d.get('firma')||d.get('name'));
+      var body=formStrings.mail_label_name+d.get('name')+'\n'+
+        formStrings.mail_label_company+(d.get('firma')||'-')+'\n'+
+        formStrings.mail_label_email+d.get('mail')+'\n'+
+        formStrings.mail_label_phone+d.get('tel')+'\n\n'+d.get('msg');
+      window.location.href='mailto:kontakt@mi-recruiting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+      status.className='form-status text-base font-medium text-navy';
+      status.textContent=formStrings.success_mailto;
+    });
+  });
+})();
+</script>
+</body>
+</html>

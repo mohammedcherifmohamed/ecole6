@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité – MI Recruiting</title>
+<meta name="description" content="Politique de confidentialité (Datenschutzerklärung) de MI Recruiting.">
+<style>
+@font-face{font-family:'Bricolage Grotesque';src:url('fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Figtree';src:url('fonts/figtree-latin-wght-normal.woff2') format('woff2');font-weight:300 900;font-display:swap}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#e8dfd8}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.4"></script>
+<style type="text/tailwindcss">
+@theme{
+  --color-navy:#11162C; --color-navy-deep:#090C19; --color-sunflower:#EAAE40;
+  --color-orange:#DE722A; --color-raspberry:#C02A4D; --color-mist:#d4cfcb;
+  --color-paper:#e8dfd8; --color-ink:#11162C; --color-muted:#4A5168; --color-line:#D8DCE8;
+  --font-display:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;
+  --font-sans:'Figtree',ui-sans-serif,system-ui,sans-serif;
+}
+@layer base{
+  body{font-family:var(--font-sans);color:var(--color-ink);-webkit-font-smoothing:antialiased}
+  :focus-visible{outline:2px solid var(--color-navy);outline-offset:2px}
+  button{cursor:pointer}
+}
+@layer components{
+  .langbtn{color:var(--color-ink)}
+  .langbtn[aria-pressed="true"]{background:var(--color-navy);color:#e8dfd8}
+  .navlink[aria-current="page"]{color:var(--color-navy);box-shadow:inset 0 -3px 0 var(--color-orange)}
+  .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero-pic{animation:grow 1.1s cubic-bezier(.2,.7,.2,1) .15s both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{clip-path:inset(35% 0 0 0);opacity:0}to{clip-path:inset(0 0 0 0);opacity:1}}
+  @media (prefers-reduced-motion:reduce){.rise,.hero-pic{animation:none}}
+  .legal{overflow-wrap:anywhere;hyphens:auto}
+  .legal h2{font-family:var(--font-display);font-weight:700;font-size:1.6rem;line-height:1.2;color:var(--color-navy);margin-top:3rem}
+  .legal h3{font-weight:700;font-size:1.15rem;color:var(--color-ink);margin-top:1.75rem}
+  .legal p,.legal li{font-size:1.05rem;line-height:1.75}
+  .legal p{margin-top:.8rem}
+  .legal ul,.legal ol{margin-top:.8rem;padding-left:1.4rem}
+  .legal ul{list-style:disc} .legal ol{list-style:decimal}
+  .legal li{margin-top:.35rem}
+  .legal a{color:var(--color-raspberry);text-decoration:underline}
+}
+</style>
+</head>
+<body class="bg-paper">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-sunflower focus:px-4 focus:py-2 focus:font-semibold focus:text-navy">Aller au contenu</a>
+
+<header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex h-16 items-center justify-between gap-6">
+    <a href="index.html" class="flex shrink-0 items-center rounded focus-visible:outline-2 focus-visible:outline-navy" aria-label="MI Recruiting">
+      <img src="images/logo.jpeg" alt="MI Recruiting" class="h-11 sm:h-12 w-auto object-contain">
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Navigation principale">
+              <a href="unternehmen.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Entreprises
+        </a>
+              <a href="bewerber.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Candidats
+        </a>
+              <a href="aerzte.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Médecins &amp; cliniques
+        </a>
+              <a href="academy.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Moay Academy
+        </a>
+              <a href="ueber-uns.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          À propos
+        </a>
+          </nav>
+
+    <div class="flex items-center gap-3">
+      <div class="flex overflow-hidden rounded-full border border-line text-sm font-semibold" role="group" aria-label="Langue">
+                  <a href="datenschutz.html"
+             class="langbtn px-3 py-1.5"
+             aria-pressed="true">
+            FR
+          </a>
+                  <a href="de/datenschutz.html"
+             class="langbtn px-3 py-1.5"
+             aria-pressed="false">
+            DE
+          </a>
+              </div>
+
+      <a href="kontakt.html"
+                  class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy max-lg:hidden !py-2">
+        Contact
+      </a>
+
+      <button type="button" id="menu-btn" class="grid size-10 place-items-center rounded-lg border border-line lg:hidden" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" class="size-6 text-navy" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="menu" class="hidden border-t border-line bg-paper lg:hidden" aria-label="Menu mobile">
+    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col py-3 text-lg">
+              <a href="unternehmen.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Entreprises
+        </a>
+              <a href="bewerber.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Candidats
+        </a>
+              <a href="aerzte.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Médecins &amp; cliniques
+        </a>
+              <a href="academy.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Moay Academy
+        </a>
+              <a href="ueber-uns.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          À propos
+        </a>
+            <a href="kontakt.html"
+                  class="py-3 font-semibold text-navy">
+        Contact
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="bg-navy text-white">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 py-12 sm:py-16">
+    <h1 class="font-display text-3xl font-bold tracking-tight sm:text-5xl">Datenschutzerklärung</h1>
+  </div>
+</section>
+
+<section class="py-12 sm:py-16">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <div class="max-w-3xl">
+              <p class="mb-6 rounded-lg bg-mist px-4 py-3 text-base">Les mentions légales sont disponibles uniquement en allemand.</p>
+            <div lang="de" class="legal !mt-0 [&>h2:first-child]:mt-0">
+        <h2>Allgemeine Informationen</h2>
+        <p>Im Folgenden erhalten Sie einen verständlichen Überblick darüber, was mit Ihren <strong>personenbezogenen Daten</strong> geschieht, wenn Sie unsere Website besuchen. <strong>Personenbezogene Daten</strong> sind alle Informationen, mit denen Sie persönlich identifiziert werden können. Ausführliche Details zum Thema Datenschutz finden Sie in unserer Datenschutzerklärung weiter unten auf dieser Seite.</p>
+        <h2>Datenerfassung auf dieser Website</h2>
+        <h3>Wer ist für die Datenerfassung zuständig?</h3>
+        <p>Die Verantwortung für die Datenverarbeitung auf dieser Website liegt beim Betreiber der Website. Die entsprechenden Kontaktdaten finden Sie im Abschnitt <strong>„Verantwortliche Stelle"</strong> weiter unten in dieser Datenschutzerklärung.</p>
+        <h3>Wie werden Ihre Daten erfasst?</h3>
+        <p><strong>Es gibt zwei Wege, wie wir Daten von Ihnen erhalten:</strong></p>
+        <ol><li><strong>Daten, die Sie selbst eingeben:</strong> Zum Beispiel, wenn Sie ein Formular ausfüllen und uns Informationen mitteilen.</li><li><strong>Daten, die automatisch erfasst werden:</strong> Beim Besuch der Website erheben unsere IT-Systeme automatisch bestimmte technische Informationen, wie etwa den verwendeten Browser, das Betriebssystem oder den Zeitpunkt des Zugriffs. Diese Erfassung erfolgt entweder automatisch oder auf Grundlage Ihrer Einwilligung.</li></ol>
+        <h3>Warum erfassen wir Ihre Daten?</h3>
+        <p>Ein Teil der erhobenen Daten ist notwendig, um den <strong>einwandfreien Betrieb der Website sicherzustellen</strong>. Andere Informationen helfen uns dabei, <strong>das Verhalten der Nutzer zu analysieren</strong> und unsere Website entsprechend zu optimieren.</p>
+        <h3>Welche Rechte haben Sie bezüglich Ihrer Daten?</h3>
+        <p>Sie haben jederzeit das Recht, <strong>kostenlos Auskunft</strong> über Herkunft, Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Außerdem haben Sie das Recht:</p>
+        <ul><li>die <strong>Berichtigung</strong> unrichtiger Daten zu verlangen,</li><li>die <strong>Löschung</strong> Ihrer Daten zu fordern,</li><li>die <strong>Einschränkung der Verarbeitung</strong> zu verlangen,</li><li>unter bestimmten Voraussetzungen der <strong>Verarbeitung zu widersprechen</strong>,</li><li>und das <strong>Recht auf Datenübertragbarkeit</strong>, d. h. Sie können verlangen, dass wir Ihnen oder einem Dritten die Daten in einem gängigen, maschinenlesbaren Format zur Verfügung stellen.</li></ul>
+        <p>Wenn Sie eine <strong>Einwilligung zur Datenverarbeitung</strong> erteilt haben, können Sie diese <strong>jederzeit mit Wirkung für die Zukunft widerrufen</strong>.</p>
+        <p>Außerdem steht Ihnen ein <strong>Beschwerderecht bei der zuständigen Aufsichtsbehörde</strong> zu, wenn Sie der Meinung sind, dass Ihre Daten unrechtmäßig verarbeitet werden.</p>
+        <h2>Hosting</h2>
+        <p>Unsere Website wird bei einem externen Dienstleister gehostet (Webhosting-Anbieter). Die <strong>personenbezogenen Daten</strong>, die auf dieser Website erfasst werden, werden daher auf den Servern des Hosters gespeichert. Dazu können insbesondere gehören:</p>
+        <ul><li>IP-Adressen</li><li>Meta- und Kommunikationsdaten</li><li>Websitezugriffe</li><li>Kontaktdaten</li><li>Vertragsdaten</li><li>sonstige Daten, die über die Website generiert werden</li></ul>
+        <p>Der Einsatz des Hosters erfolgt zum Zweck der <strong>sicheren, schnellen und zuverlässigen Bereitstellung unserer Website</strong> durch einen professionellen Anbieter (berechtigtes Interesse gemäß Art. 6 Abs. 1 lit. f DSGVO).</p>
+        <p>Wenn eine entsprechende <strong>Einwilligung</strong> abgefragt wurde (z. B. zur Speicherung von Cookies oder Zugriff auf Informationen im Endgerät), erfolgt die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO. Die Einwilligung ist jederzeit widerrufbar.</p>
+        <h3>Einsatz von Auftragsverarbeitung</h3>
+        <p>Wir haben mit dem Hoster einen <strong>Vertrag zur Auftragsverarbeitung (AVV)</strong> geschlossen. Dieser stellt sicher, dass die Daten nur entsprechend unseren Anweisungen und im Rahmen der geltenden Datenschutzgesetze verarbeitet werden.</p>
+        <h2>Allgemeine Hinweise und Pflichtinformationen</h2>
+        <h3>Datenschutz</h3>
+        <p>Der Schutz Ihrer persönlichen Daten ist uns ein wichtiges Anliegen. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p>
+        <p>Wenn Sie diese Website nutzen, werden verschiedene <strong>personenbezogene Daten</strong> erhoben. Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden können. In dieser Datenschutzerklärung erklären wir, <strong>welche Daten wir erheben, wie wir sie nutzen und zu welchem Zweck</strong>.</p>
+        <p>Wir weisen darauf hin, dass die <strong>Datenübertragung im Internet</strong> (z. B. bei der Kommunikation per E-Mail) <strong>Sicherheitslücken aufweisen kann</strong>. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.</p>
+        <h3>Hinweis zur verantwortlichen Stelle</h3>
+        <p>Die <strong>verantwortliche Stelle</strong> für die Datenverarbeitung auf dieser Website ist:</p>
+        <p><em>Mohammed Selmet</em><br><em>Adresse: Arthur Gruber Str 74, 71065 Sindelfingen</em><br><em>+4915511311390</em><br><em>E-Mail: <a href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></em></p>
+        <p>Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten entscheidet.</p>
+        <h3>Speicherdauer</h3>
+        <p>Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, <strong>verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt</strong>. Wenn Sie ein <strong>berechtigtes Löschersuchen geltend machen</strong> oder eine <strong>Einwilligung zur Datenverarbeitung widerrufen</strong>, werden Ihre Daten gelöscht, sofern wir <strong>keine anderen rechtlich zulässigen Gründe</strong> für die Speicherung haben (z. B. steuer- oder handelsrechtliche Aufbewahrungsfristen); in letzterem Fall erfolgt die Löschung nach Wegfall dieser Gründe.</p>
+        <h3>Allgemeine Hinweise zu den Rechtsgrundlagen der Datenverarbeitung auf dieser Website</h3>
+        <p>Die Verarbeitung Ihrer personenbezogenen Daten erfolgt <strong>auf Grundlage der Datenschutz-Grundverordnung (DSGVO)</strong>. Je nachdem, zu welchem Zweck die Daten erhoben werden, stützen wir uns dabei auf unterschiedliche Rechtsgrundlagen:</p>
+        <ul><li><strong>Art. 6 Abs. 1 lit. a DSGVO (Einwilligung):</strong> Wenn Sie uns ausdrücklich Ihre Zustimmung gegeben haben, z. B. zur Nutzung von Cookies oder zur Kontaktaufnahme über ein Formular.</li><li><strong>Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung):</strong> Wenn die Verarbeitung Ihrer Daten zur <strong>Erfüllung eines Vertrags</strong> oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist, etwa bei Anfragen zu unseren Leistungen.</li><li><strong>Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung):</strong> Wenn wir gesetzlich verpflichtet sind, bestimmte Daten zu verarbeiten, z. B. zur Erfüllung steuerrechtlicher Vorgaben.</li><li><strong>Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse):</strong> Wenn wir ein <strong>berechtigtes Interesse</strong> an der Verarbeitung Ihrer Daten haben, z. B. zur technisch fehlerfreien und sicheren Bereitstellung der Website oder zur Reichweitenanalyse – vorausgesetzt, Ihre Interessen überwiegen nicht.</li></ul>
+        <p>Sofern eine <strong>Einwilligung</strong> eingeholt wurde, erfolgt die Datenverarbeitung <strong>ausschließlich auf dieser Grundlage</strong> (Art. 6 Abs. 1 lit. a DSGVO). Die Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden.</p>
+        <h3>Wer erhält Ihre personenbezogenen Daten?</h3>
+        <p>Damit wir unsere Leistungen erbringen und die Website betreiben können, ist es manchmal nötig, Ihre Daten <strong>an andere Stellen weiterzugeben</strong>. Das geschieht nur dann, wenn es erlaubt ist oder Sie vorher zugestimmt haben.</p>
+        <p>Mögliche Empfänger sind zum Beispiel:</p>
+        <ul><li><strong>Technische Dienstleister</strong>, die uns beim Betrieb dieser Website unterstützen (z. B. Webhosting oder Wartung)</li><li><strong>Behörden oder Ämter</strong>, falls wir gesetzlich dazu verpflichtet sind</li><li><strong>Kooperationspartner</strong>, sofern Sie Ihre ausdrückliche Einwilligung erteilt haben</li></ul>
+        <p>Alle diese Empfänger sind verpflichtet, mit Ihren Daten <strong>sorgfältig und sicher umzugehen</strong> und sie nur für den jeweiligen Zweck zu verwenden.</p>
+        <p>Falls wir Daten in <strong>Länder außerhalb der EU oder des Europäischen Wirtschaftsraums (EWR)</strong> übermitteln, achten wir darauf, dass ein <strong>angemessenes Datenschutzniveau</strong> gewährleistet ist – zum Beispiel durch sogenannte <strong>EU-Standardvertragsklauseln</strong>.</p>
+        <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3>
+        <p>Sofern Sie uns eine <strong>Einwilligung zur Verarbeitung Ihrer personenbezogenen Daten</strong> erteilt haben, können Sie diese <strong>jederzeit und ohne Angabe von Gründen widerrufen</strong>.</p>
+        <p>Der Widerruf wirkt sich <strong>nur auf die Zukunft aus</strong> und berührt nicht die Rechtmäßigkeit der Datenverarbeitung, die bis zum Widerruf auf Basis Ihrer Einwilligung erfolgt ist.</p>
+        <p>Um Ihre Einwilligung zu widerrufen, genügt eine einfache Mitteilung an uns – zum Beispiel per E-Mail.</p>
+        <p>Nach Ihrem Widerruf werden wir die Verarbeitung Ihrer Daten, für die die Einwilligung erforderlich war, einstellen, sofern keine andere Rechtsgrundlage besteht.</p>
+        <h3>Beschwerderecht bei der zuständigen Aufsichtsbehörde</h3>
+        <p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, wenn Sie der Meinung sind, dass die Verarbeitung Ihrer personenbezogenen Daten gegen geltendes Datenschutzrecht verstößt.</p>
+        <p>Die zuständige Aufsichtsbehörde richtet sich in der Regel nach Ihrem <strong>Wohn- oder Aufenthaltsort</strong>, Ihrem <strong>Arbeitsplatz</strong> oder dem Ort des mutmaßlichen Verstoßes.</p>
+        <p>Eine Beschwerde bei einer Aufsichtsbehörde schließt andere Rechtsbehelfe, insbesondere den Rechtsweg, nicht aus.</p>
+        <h3>Recht auf Datenübertragbarkeit</h3>
+        <p>Sie haben das Recht, die personenbezogenen Daten, die Sie uns bereitgestellt haben, in einem <strong>strukturierten, gängigen und maschinenlesbaren Format</strong> zu erhalten. Außerdem können Sie verlangen, dass wir diese Daten direkt an einen anderen Verantwortlichen übertragen, soweit dies technisch machbar ist.</p>
+        <p>Dieses Recht gilt nur für Daten, die auf Ihrer Einwilligung oder einem Vertrag basieren und deren Verarbeitung automatisiert erfolgt.</p>
+        <h3>Auskunft, Berichtigung und Löschung</h3>
+        <p>Sie haben das Recht, jederzeit kostenlos Auskunft darüber zu erhalten, welche personenbezogenen Daten wir über Sie speichern. Außerdem können Sie die <strong>Berichtigung</strong> unrichtiger oder unvollständiger Daten verlangen.</p>
+        <p>Wenn Sie möchten, können Sie auch die <strong>Löschung</strong> Ihrer personenbezogenen Daten verlangen, soweit dem keine gesetzlichen Aufbewahrungspflichten oder berechtigten Interessen entgegenstehen.</p>
+        <h3>Recht auf Einschränkung der Verarbeitung</h3>
+        <p>Sie haben das Recht, die Verarbeitung Ihrer personenbezogenen Daten unter bestimmten Voraussetzungen einzuschränken. Das bedeutet, dass Ihre Daten zwar gespeichert, aber nicht weiterverarbeitet werden dürfen.</p>
+        <p>Dieses Recht besteht insbesondere, wenn</p>
+        <ul><li>Sie die Richtigkeit der Daten bestreiten,</li><li>die Verarbeitung unrechtmäßig ist, Sie aber statt der Löschung die Einschränkung verlangen,</li><li>wir die Daten für die Zwecke der Verarbeitung nicht mehr benötigen, Sie diese jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigen,</li><li>Sie Widerspruch gegen die Verarbeitung eingelegt haben und noch nicht feststeht, ob unsere berechtigten Gründe gegenüber Ihren Gründen überwiegen.</li></ul>
+        <h3>Ablehnung unerwünschter E-Mails</h3>
+        <p>Wir widersprechen hiermit der Nutzung der im Zusammenhang mit den im Impressum zu machenden Pflichtangaben veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich von uns angeforderten Werbe- und Informationsmaterialien. Die Betreiber dieser Website und ihrer Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa über SPAM-Nachrichten, vor.</p>
+        <h2>Datenerfassung auf unserer Website</h2>
+        <h3>Cookies</h3>
+        <p>Auf unseren Internetseiten verwenden wir teilweise sogenannte <strong>Cookies</strong>. Diese kleinen Textdateien richten auf Ihrem Computer keinen Schaden an und enthalten keine Viren. Cookies helfen uns, unser Angebot für Sie <strong>nutzerfreundlicher, effizienter und sicherer</strong> zu gestalten. Ihr Browser speichert diese Dateien auf Ihrem Gerät.</p>
+        <p>Die meisten Cookies, die wir verwenden, sind sogenannte <strong>Session-Cookies</strong>. Sie werden automatisch gelöscht, sobald Sie Ihren Besuch beenden. Andere Cookies bleiben auf Ihrem Gerät gespeichert, bis Sie sie selbst löschen. Diese helfen uns, Ihren Browser bei Ihrem nächsten Besuch wiederzuerkennen.</p>
+        <p>Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies informiert werden und diese nur im Einzelfall erlauben. Außerdem können Sie die Annahme von Cookies für bestimmte Fälle oder generell deaktivieren sowie die Cookies automatisch beim Schließen des Browsers löschen lassen. Bitte beachten Sie, dass bei Deaktivierung von Cookies manche Funktionen dieser Website eingeschränkt sein können.</p>
+        <p>Cookies, die für den reibungslosen Ablauf der elektronischen Kommunikation oder zur Bereitstellung von von Ihnen gewünschten Funktionen (z. B. Warenkorbfunktion) notwendig sind, werden auf Grundlage von <strong>Art. 6 Abs. 1 lit. f DSGVO</strong> gespeichert. Wir haben ein berechtigtes Interesse daran, diese Cookies zu verwenden, um unsere Dienste technisch fehlerfrei und optimiert anzubieten.</p>
+        <p>Andere Cookies, etwa zur Analyse Ihres Surfverhaltens, werden in dieser Datenschutzerklärung gesondert behandelt.</p>
+        <h3>Server-Log-Dateien</h3>
+        <p>Bei jedem Besuch unserer Website werden automatisch Daten in sogenannten <strong>Server-Log-Dateien</strong> gespeichert. Diese Daten umfassen beispielsweise:</p>
+        <ul><li>Ihre IP-Adresse</li><li>Datum und Uhrzeit des Zugriffs</li><li>Name und URL der aufgerufenen Datei</li><li>Website, von der Sie uns besuchen (Referrer)</li><li>verwendeter Browser und Betriebssystem</li><li>Übertragene Datenmenge</li><li>Meldung, ob der Zugriff erfolgreich war</li></ul>
+        <p>Diese Daten werden ausschließlich zum Zweck der Sicherstellung eines störungsfreien Betriebs der Website, zur Verbesserung unseres Angebots und zur Sicherheit der IT-Systeme verarbeitet.</p>
+        <p>Eine Zuordnung der Daten zu einer bestimmten Person erfolgt nicht. Die Daten werden spätestens nach 7 Tagen gelöscht, sofern keine gesetzliche Aufbewahrungspflicht besteht.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-navy text-white/85">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <p class="font-display text-2xl font-bold text-white">MI Recruiting</p>
+      <p class="mt-3 max-w-sm leading-relaxed">Nous construisons des ponts entre les entreprises et les professionnels qualifiés d’Allemagne et de l’étranger.</p>
+    </div>
+
+    <div class="md:col-span-3">
+      <p class="font-semibold text-white">Pages</p>
+      <ul class="mt-3 space-y-2">
+                  <li><a class="hover:text-sunflower" href="unternehmen.html">Entreprises</a></li>
+                  <li><a class="hover:text-sunflower" href="bewerber.html">Candidats</a></li>
+                  <li><a class="hover:text-sunflower" href="aerzte.html">Médecins &amp; cliniques</a></li>
+                  <li><a class="hover:text-sunflower" href="academy.html">Moay Academy</a></li>
+                  <li><a class="hover:text-sunflower" href="ueber-uns.html">À propos</a></li>
+                  <li><a class="hover:text-sunflower" href="kontakt.html">Contact</a></li>
+              </ul>
+    </div>
+
+    <div class="md:col-span-4">
+      <p class="font-semibold text-white">Contact</p>
+      <ul class="mt-3 space-y-2">
+        <li><a class="hover:text-sunflower" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></li>
+        <li><a class="hover:text-sunflower" href="tel:+4915511311390">+49 15511311390</a></li>
+        <li>Arthur Gruber Str 74, 71065 Sindelfingen</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-white/15">
+    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col gap-3 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+      <p>© <span id="year">2026</span> MI Recruiting · Propriétaire : Mohammed Selmet</p>
+      <p class="flex gap-5">
+        <a class="hover:text-sunflower" href="impressum.html">Impressum</a>
+        <a class="hover:text-sunflower" href="datenschutz.html">Confidentialité</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var mb=document.getElementById('menu-btn'),menu=document.getElementById('menu');
+  if(mb&&menu){mb.addEventListener('click',function(){var open=menu.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',String(open));});}
+  var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
+
+  var formStrings={"aria_label":"Formulaire de contact","name":"Nom","company":"Entreprise","email":"E-mail","phone":"T\u00e9l\u00e9phone","message":"Message","privacy_prefix":"J\u2019ai lu la","privacy_link":"politique de confidentialit\u00e9","privacy_suffix":"et j\u2019accepte le traitement de mes donn\u00e9es. *","submit":"Envoyer la demande","error_required":"Veuillez remplir tous les champs obligatoires (*) et accepter la politique de confidentialit\u00e9.","success_mailto":"Votre application e-mail s\u2019est ouverte. Envoyez le message pour finaliser la demande.","mail_subject_prefix":"Demande de personnel \u2013 ","mail_label_name":"Nom : ","mail_label_company":"Entreprise : ","mail_label_email":"E-mail : ","mail_label_phone":"T\u00e9l\u00e9phone : "};
+  document.querySelectorAll('form[data-mailform]').forEach(function(f){
+    var status=f.querySelector('.form-status');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!f.checkValidity()){
+        f.reportValidity();
+        status.className='form-status text-base font-medium text-raspberry';
+        status.textContent=formStrings.error_required;
+        return;
+      }
+      var d=new FormData(f);
+      var subject=formStrings.mail_subject_prefix+(d.get('firma')||d.get('name'));
+      var body=formStrings.mail_label_name+d.get('name')+'\n'+
+        formStrings.mail_label_company+(d.get('firma')||'-')+'\n'+
+        formStrings.mail_label_email+d.get('mail')+'\n'+
+        formStrings.mail_label_phone+d.get('tel')+'\n\n'+d.get('msg');
+      window.location.href='mailto:kontakt@mi-recruiting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+      status.className='form-status text-base font-medium text-navy';
+      status.textContent=formStrings.success_mailto;
+    });
+  });
+})();
+</script>
+</body>
+</html>

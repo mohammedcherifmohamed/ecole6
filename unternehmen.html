@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pour les entreprises – MI Recruiting</title>
+<meta name="description" content="Professionnels qualifiés et apprentis de l’étranger pour votre entreprise : recrutement, école de langues, reconnaissance, visa et arrivée tout-en-un.">
+<style>
+@font-face{font-family:'Bricolage Grotesque';src:url('fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Figtree';src:url('fonts/figtree-latin-wght-normal.woff2') format('woff2');font-weight:300 900;font-display:swap}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#e8dfd8}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.4"></script>
+<style type="text/tailwindcss">
+@theme{
+  --color-navy:#11162C; --color-navy-deep:#090C19; --color-sunflower:#EAAE40;
+  --color-orange:#DE722A; --color-raspberry:#C02A4D; --color-mist:#d4cfcb;
+  --color-paper:#e8dfd8; --color-ink:#11162C; --color-muted:#4A5168; --color-line:#D8DCE8;
+  --font-display:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;
+  --font-sans:'Figtree',ui-sans-serif,system-ui,sans-serif;
+}
+@layer base{
+  body{font-family:var(--font-sans);color:var(--color-ink);-webkit-font-smoothing:antialiased}
+  :focus-visible{outline:2px solid var(--color-navy);outline-offset:2px}
+  button{cursor:pointer}
+}
+@layer components{
+  .langbtn{color:var(--color-ink)}
+  .langbtn[aria-pressed="true"]{background:var(--color-navy);color:#e8dfd8}
+  .navlink[aria-current="page"]{color:var(--color-navy);box-shadow:inset 0 -3px 0 var(--color-orange)}
+  .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero-pic{animation:grow 1.1s cubic-bezier(.2,.7,.2,1) .15s both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{clip-path:inset(35% 0 0 0);opacity:0}to{clip-path:inset(0 0 0 0);opacity:1}}
+  @media (prefers-reduced-motion:reduce){.rise,.hero-pic{animation:none}}
+  .legal{overflow-wrap:anywhere;hyphens:auto}
+  .legal h2{font-family:var(--font-display);font-weight:700;font-size:1.6rem;line-height:1.2;color:var(--color-navy);margin-top:3rem}
+  .legal h3{font-weight:700;font-size:1.15rem;color:var(--color-ink);margin-top:1.75rem}
+  .legal p,.legal li{font-size:1.05rem;line-height:1.75}
+  .legal p{margin-top:.8rem}
+  .legal ul,.legal ol{margin-top:.8rem;padding-left:1.4rem}
+  .legal ul{list-style:disc} .legal ol{list-style:decimal}
+  .legal li{margin-top:.35rem}
+  .legal a{color:var(--color-raspberry);text-decoration:underline}
+}
+</style>
+</head>
+<body class="bg-paper">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-sunflower focus:px-4 focus:py-2 focus:font-semibold focus:text-navy">Aller au contenu</a>
+
+<header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex h-16 items-center justify-between gap-6">
+    <a href="index.html" class="flex shrink-0 items-center rounded focus-visible:outline-2 focus-visible:outline-navy" aria-label="MI Recruiting">
+      <img src="images/logo.jpeg" alt="MI Recruiting" class="h-11 sm:h-12 w-auto object-contain">
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Navigation principale">
+              <a href="unternehmen.html" aria-current="page" class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Entreprises
+        </a>
+              <a href="bewerber.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Candidats
+        </a>
+              <a href="aerzte.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Médecins &amp; cliniques
+        </a>
+              <a href="academy.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          Moay Academy
+        </a>
+              <a href="ueber-uns.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          À propos
+        </a>
+          </nav>
+
+    <div class="flex items-center gap-3">
+      <div class="flex overflow-hidden rounded-full border border-line text-sm font-semibold" role="group" aria-label="Langue">
+                  <a href="unternehmen.html"
+             class="langbtn px-3 py-1.5"
+             aria-pressed="true">
+            FR
+          </a>
+                  <a href="de/unternehmen.html"
+             class="langbtn px-3 py-1.5"
+             aria-pressed="false">
+            DE
+          </a>
+              </div>
+
+      <a href="kontakt.html"
+                  class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy max-lg:hidden !py-2">
+        Contact
+      </a>
+
+      <button type="button" id="menu-btn" class="grid size-10 place-items-center rounded-lg border border-line lg:hidden" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" class="size-6 text-navy" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="menu" class="hidden border-t border-line bg-paper lg:hidden" aria-label="Menu mobile">
+    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col py-3 text-lg">
+              <a href="unternehmen.html"
+            aria-current="page"            class="border-b border-line/70 py-3 font-medium text-ink">
+          Entreprises
+        </a>
+              <a href="bewerber.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Candidats
+        </a>
+              <a href="aerzte.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Médecins &amp; cliniques
+        </a>
+              <a href="academy.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          Moay Academy
+        </a>
+              <a href="ueber-uns.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          À propos
+        </a>
+            <a href="kontakt.html"
+                  class="py-3 font-semibold text-navy">
+        Contact
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="overflow-hidden bg-navy text-white">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid items-center gap-10 pb-14 pt-12 sm:pb-20 sm:pt-16 md:grid-cols-12">
+    <div class="rise md:col-span-7">
+      <h1 class="font-display text-4xl font-bold leading-[1.08] tracking-tight text-balance sm:text-5xl">Votre succès est notre mission</h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl">Une collaboration réussie résulte d’une coopération parfaite et de la satisfaction de toutes les parties impliquées. Chaque jour, nous créons les meilleures conditions pour vous aider à atteindre vos objectifs et garantir un succès durable.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-sunflower text-navy hover:bg-white focus-visible:outline-sunflower" href="#anfrage">Signaler un besoin</a>
+      </div>
+    </div>
+    <div class="hero-pic mx-auto w-full max-w-sm md:col-span-5 md:max-w-none">
+      <div class="relative aspect-[4/4.2]">
+        <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-t-full border-2 border-sunflower" aria-hidden="true"></div>
+        <div class="relative h-full overflow-hidden rounded-t-full bg-mist">
+          <img src="images/handshake.png" alt="Poignée de main lors d’un rendez-vous d’affaires" class="h-full w-full object-cover" decoding="async">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <div class="grid gap-12 lg:grid-cols-12">
+      <div class="space-y-5 lg:col-span-7">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance">Vous cherchez du personnel qualifié ?</h2>
+                  <p class="text-lg leading-relaxed text-ink">Nous avons fait de la lutte contre la pénurie de main-d’œuvre spécialisée notre mission. C’est pourquoi nous vous accompagnons tout au long du processus de candidature jusqu’à l’entrée de vos professionnels étrangers – et bien au-delà. En tant que partenaire à long terme pour les entreprises de la région Ortenau, nous accompagnons principalement les entreprises des secteurs social, médical, artisanal et gastronomique.</p>
+                  <p class="text-lg leading-relaxed text-ink">Notre équipe œuvre chaque jour pour connecter les personnes et les entreprises. Nous disposons d’une expertise exceptionnelle dans le recrutement de professionnels qualifiés et de cadres venant de l’étranger.</p>
+                  <p class="text-lg leading-relaxed text-ink">Grâce à notre solide réseau, nous pouvons mettre à votre disposition des professionnels étrangers dans les plus brefs délais. Nous gérons rapidement et efficacement les procédures de reconnaissance et de visa.</p>
+                  <p class="text-lg leading-relaxed text-ink">En tant que cabinet de recrutement, nous vous soutenons de manière rapide, efficace et fiable dans le recrutement de divers postes au sein de votre entreprise.</p>
+              </div>
+      <div class="lg:col-span-5">
+        <div class="relative mx-auto max-w-sm aspect-[4/4.6]">
+          <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-t-full border-2 border-orange" aria-hidden="true"></div>
+          <div class="relative h-full overflow-hidden rounded-t-full bg-mist">
+            <img src="images/globe.jpg" alt="Globe avec des symboles de personnes formant un réseau" class="h-full w-full object-cover" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-mist py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance max-w-2xl">Avantages pour votre entreprise</h2>
+    <p class="text-lg leading-relaxed text-ink mt-4 max-w-2xl font-medium">Vous souhaitez des candidats de la plus haute qualité et des recrutements stables et durables ? Une collaboration avec nous rend cela possible.</p>
+    <div class="mt-10 grid gap-6 lg:grid-cols-3">
+              <div class="rounded-2xl bg-white p-7">
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Moins de travail</h3>
+          <p class="mt-3 leading-relaxed text-ink">La recherche de collaborateurs qualifiés peut être longue et chronophage. En nous confiant ce processus, vous vous épargnez la publication d’annonces et la sélection laborieuse des candidatures. Nous vous présentons directement des candidats qualifiés. De plus, nous nous occupons du processus de reconnaissance et de la procédure accélérée pour les travailleurs qualifiés, vous permettant ainsi de vous concentrer sur votre cœur de métier.</p>
+        </div>
+              <div class="rounded-2xl bg-white p-7">
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Des candidats qualifiés bénéficiant d’une préparation ciblée</h3>
+          <p class="mt-3 leading-relaxed text-ink">Grâce à notre vaste vivier de candidats en Allemagne et à l’étranger, ainsi qu’à notre collaboration avec des partenaires internationaux, nous trouvons des professionnels qualifiés et des apprentis adaptés à vos besoins. Grâce à notre propre école de langues, les candidats sont préparés sur le plan linguistique aux exigences du monde professionnel en Allemagne (niveau B2 minimum). Nous accordons également une attention particulière à leurs compétences professionnelles et à leurs qualités personnelles.</p>
+        </div>
+              <div class="rounded-2xl bg-white p-7">
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Bien conseillés</h3>
+          <p class="mt-3 leading-relaxed text-ink">Avec notre savoir-faire, nous offrons des avantages concrets pour votre entreprise. Nous vous conseillons de manière approfondie et vous accompagnons de l’annonce du poste jusqu’à l’embauche de votre collaborateur et au-delà.</p>
+        </div>
+          </div>
+  </div>
+</section>
+
+<section class="py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance max-w-2xl">Qui nous recrutons pour vous</h2>
+    <div class="mt-12 grid gap-14 lg:grid-cols-2">
+              <article>
+          <div class="overflow-hidden rounded-2xl">
+            <img src="images/nurses-ward.jpg" alt="Apprentis en tenue de soins au chevet d’un patient" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async">
+          </div>
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-6 !text-2xl">Recrutement et placement d’apprentis</h3>
+                      <p class="text-lg leading-relaxed text-ink mt-3">Vous formez des apprentis dans les domaines des soins, de l’hôtellerie et de la restauration, et recherchez de nouvelles sources de recrutement pour vos programmes de formation ? Le recrutement de candidats internationaux représente alors une réelle opportunité.</p>
+                      <p class="text-lg leading-relaxed text-ink mt-3">Grâce à notre propre école de langues située à l’étranger, nous préparons les candidats de manière ciblée aux exigences linguistiques en Allemagne et les accompagnons jusqu’au niveau B2 en allemand.</p>
+                  </article>
+              <article>
+          <div class="overflow-hidden rounded-2xl">
+            <img src="images/business.jpg" alt="Poignée de main entre deux professionnels au bureau" class="aspect-[16/10] w-full object-cover" loading="lazy" decoding="async">
+          </div>
+          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-6 !text-2xl">Recrutement de travailleurs (professionnels de la santé et autres professions)</h3>
+                      <p class="text-lg leading-relaxed text-ink mt-3">Nos professionnels, notamment les infirmiers, ont suivi leur formation dans leur pays d’origine, généralement dans le cadre d’un programme de licence en soins infirmiers. Ils apprennent déjà l’allemand dans leur pays d’origine, avec un niveau d’au moins B2, et possèdent un certificat de langue allemande de niveau B1 ou B2.</p>
+                      <p class="text-lg leading-relaxed text-ink mt-3">De nombreux candidats ont entre 2 et 8 ans d’expérience professionnelle et sont impatients de mettre en pratique leurs connaissances et compétences après une période d’intégration réussie en Allemagne. Nos professionnels incluent également des sages-femmes, des physiothérapeutes, des MTRA, des OTA et d’autres métiers médicaux connexes.</p>
+                  </article>
+          </div>
+  </div>
+</section>
+
+<section class="bg-mist py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <div class="grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4 lg:sticky lg:top-24 lg:self-start">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance">Nos services en un coup d’œil</h2>
+        <div class="mt-6 rounded-2xl border-2 border-raspberry bg-white p-6">
+          <p class="font-semibold text-raspberry">Un interlocuteur dédié</p>
+          <p class="mt-2 leading-relaxed">Mise à disposition d’un interlocuteur dédié aux candidats tout au long du processus de recrutement.</p>
+        </div>
+      </div>
+
+      <ol class="relative lg:col-span-8 before:absolute before:left-5 before:top-2 before:h-[calc(100%-1rem)] before:w-0.5 before:bg-line before:content-['']">
+                  <li class="relative pb-10 pl-14 last:pb-0">
+            <span class="absolute left-0 top-0 grid size-10 place-items-center rounded-full bg-raspberry font-display text-lg font-bold text-white" aria-hidden="true">1</span>
+            <h3 class="font-display text-xl font-semibold leading-snug text-navy !text-2xl">Dans le pays d’origine</h3>
+            <div class="mt-4">
+              <ul class="space-y-3 text-lg leading-relaxed text-ink">
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Organisation des autorisations nécessaires au recrutement dans les pays d’origine des candidats</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Recrutement et sélection de professionnels qualifiés et de candidats à l’apprentissage</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Organisation et mise en œuvre de cours d’allemand du niveau A1 au niveau B2 au sein de notre propre école de langues à l’étranger</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Évaluations régulières du niveau linguistique et préparation aux examens officiels B1 et B2 selon le Cadre européen commun de référence pour les langues (CECRL)</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Vérification des compétences linguistiques réelles ainsi que de l’authenticité des diplômes scolaires et professionnels</span>
+                  </li>
+                              </ul>
+            </div>
+          </li>
+                  <li class="relative pb-10 pl-14 last:pb-0">
+            <span class="absolute left-0 top-0 grid size-10 place-items-center rounded-full bg-raspberry font-display text-lg font-bold text-white" aria-hidden="true">2</span>
+            <h3 class="font-display text-xl font-semibold leading-snug text-navy !text-2xl">Reconnaissance et visa</h3>
+            <div class="mt-4">
+              <ul class="space-y-3 text-lg leading-relaxed text-ink">
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Collecte, vérification, certification et traduction des documents nécessaires</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Dépôt des demandes de reconnaissance des diplômes scolaires et des qualifications professionnelles étrangers auprès des autorités compétentes</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Accompagnement des procédures de reconnaissance et organisation des éventuelles mesures compensatoires requises</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Accompagnement de la procédure accélérée pour les travailleurs qualifiés conformément à l’article 81a de la loi allemande sur le séjour des étrangers (AufenthG)</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Assistance dans les démarches de demande du titre de séjour auprès des autorités compétentes</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Organisation des formalités de visa et préparation de l’ensemble des documents nécessaires</span>
+                  </li>
+                              </ul>
+            </div>
+          </li>
+                  <li class="relative pb-10 pl-14 last:pb-0">
+            <span class="absolute left-0 top-0 grid size-10 place-items-center rounded-full bg-raspberry font-display text-lg font-bold text-white" aria-hidden="true">3</span>
+            <h3 class="font-display text-xl font-semibold leading-snug text-navy !text-2xl">Arrivée en Allemagne</h3>
+            <div class="mt-4">
+              <ul class="space-y-3 text-lg leading-relaxed text-ink">
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Réservation, organisation et accompagnement du voyage vers l’Allemagne</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Accueil personnel des candidats à leur arrivée et accompagnement jusqu’à leur destination</span>
+                  </li>
+                                  <li class="flex gap-3">
+                    <svg class="mt-1 size-5 shrink-0 text-orange" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>
+                    <span>Assistance dans les démarches administratives en Allemagne : déclaration de domicile auprès de la mairie, obtention du numéro d’identification fiscale, démarches auprès du service des étrangers, obtention du titre de séjour, ouverture d’un compte bancaire et inscription à la caisse d’assurance maladie</span>
+                  </li>
+                              </ul>
+            </div>
+          </li>
+              </ol>
+    </div>
+  </div>
+</section>
+
+<section id="anfrage" class="py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <div class="grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance">Vous avez des questions ou des souhaits spécifiques ?</h2>
+        <p class="text-lg leading-relaxed text-ink mt-4">Contactez-nous dès maintenant ! Faites-nous part de vos besoins en personnel et nous vous contacterons rapidement avec des solutions sur mesure.</p>
+        <p class="mt-6 text-lg font-semibold">E-mail : <a class="text-raspberry underline" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></p>
+      </div>
+      <div class="lg:col-span-7">
+        <form data-mailform novalidate class="grid gap-5 sm:grid-cols-2" aria-label="Formulaire de contact">
+  <div>
+    <label class="mb-1.5 block font-semibold text-ink" for="u-name">Nom *</label>
+    <input class="w-full rounded-lg border border-line bg-white px-4 py-3 text-ink focus:border-navy focus:outline-2 focus:outline-navy" id="u-name" name="name" type="text" autocomplete="name" required>
+  </div>
+  <div>
+    <label class="mb-1.5 block font-semibold text-ink" for="u-firma">Entreprise</label>
+    <input class="w-full rounded-lg border border-line bg-white px-4 py-3 text-ink focus:border-navy focus:outline-2 focus:outline-navy" id="u-firma" name="firma" type="text" autocomplete="organization">
+  </div>
+  <div>
+    <label class="mb-1.5 block font-semibold text-ink" for="u-mail">E-mail *</label>
+    <input class="w-full rounded-lg border border-line bg-white px-4 py-3 text-ink focus:border-navy focus:outline-2 focus:outline-navy" id="u-mail" name="mail" type="email" autocomplete="email" required>
+  </div>
+  <div>
+    <label class="mb-1.5 block font-semibold text-ink" for="u-tel">Téléphone *</label>
+    <input class="w-full rounded-lg border border-line bg-white px-4 py-3 text-ink focus:border-navy focus:outline-2 focus:outline-navy" id="u-tel" name="tel" type="tel" autocomplete="tel" required>
+  </div>
+  <div class="sm:col-span-2">
+    <label class="mb-1.5 block font-semibold text-ink" for="u-msg">Message *</label>
+    <textarea class="w-full rounded-lg border border-line bg-white px-4 py-3 text-ink focus:border-navy focus:outline-2 focus:outline-navy" id="u-msg" name="msg" rows="5" required></textarea>
+  </div>
+  <div class="sm:col-span-2">
+    <label class="flex gap-3 leading-relaxed text-ink">
+      <input type="checkbox" name="privacy" required class="mt-1.5 size-5 shrink-0 accent-[#11162C]">
+      <span>
+        J’ai lu la
+        <a class="font-semibold text-raspberry underline" href="datenschutz.html">politique de confidentialité</a>
+        et j’accepte le traitement de mes données. *
+      </span>
+    </label>
+  </div>
+  <div class="sm:col-span-2 flex flex-wrap items-center gap-4">
+    <button type="submit" class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy">Envoyer la demande</button>
+    <p class="form-status text-base font-medium" role="status" aria-live="polite"></p>
+  </div>
+</form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-navy text-white/85">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <p class="font-display text-2xl font-bold text-white">MI Recruiting</p>
+      <p class="mt-3 max-w-sm leading-relaxed">Nous construisons des ponts entre les entreprises et les professionnels qualifiés d’Allemagne et de l’étranger.</p>
+    </div>
+
+    <div class="md:col-span-3">
+      <p class="font-semibold text-white">Pages</p>
+      <ul class="mt-3 space-y-2">
+                  <li><a class="hover:text-sunflower" href="unternehmen.html">Entreprises</a></li>
+                  <li><a class="hover:text-sunflower" href="bewerber.html">Candidats</a></li>
+                  <li><a class="hover:text-sunflower" href="aerzte.html">Médecins &amp; cliniques</a></li>
+                  <li><a class="hover:text-sunflower" href="academy.html">Moay Academy</a></li>
+                  <li><a class="hover:text-sunflower" href="ueber-uns.html">À propos</a></li>
+                  <li><a class="hover:text-sunflower" href="kontakt.html">Contact</a></li>
+              </ul>
+    </div>
+
+    <div class="md:col-span-4">
+      <p class="font-semibold text-white">Contact</p>
+      <ul class="mt-3 space-y-2">
+        <li><a class="hover:text-sunflower" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></li>
+        <li><a class="hover:text-sunflower" href="tel:+4915511311390">+49 15511311390</a></li>
+        <li>Arthur Gruber Str 74, 71065 Sindelfingen</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-white/15">
+    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col gap-3 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+      <p>© <span id="year">2026</span> MI Recruiting · Propriétaire : Mohammed Selmet</p>
+      <p class="flex gap-5">
+        <a class="hover:text-sunflower" href="impressum.html">Impressum</a>
+        <a class="hover:text-sunflower" href="datenschutz.html">Confidentialité</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var mb=document.getElementById('menu-btn'),menu=document.getElementById('menu');
+  if(mb&&menu){mb.addEventListener('click',function(){var open=menu.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',String(open));});}
+  var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
+
+  var formStrings={"aria_label":"Formulaire de contact","name":"Nom","company":"Entreprise","email":"E-mail","phone":"T\u00e9l\u00e9phone","message":"Message","privacy_prefix":"J\u2019ai lu la","privacy_link":"politique de confidentialit\u00e9","privacy_suffix":"et j\u2019accepte le traitement de mes donn\u00e9es. *","submit":"Envoyer la demande","error_required":"Veuillez remplir tous les champs obligatoires (*) et accepter la politique de confidentialit\u00e9.","success_mailto":"Votre application e-mail s\u2019est ouverte. Envoyez le message pour finaliser la demande.","mail_subject_prefix":"Demande de personnel \u2013 ","mail_label_name":"Nom : ","mail_label_company":"Entreprise : ","mail_label_email":"E-mail : ","mail_label_phone":"T\u00e9l\u00e9phone : "};
+  document.querySelectorAll('form[data-mailform]').forEach(function(f){
+    var status=f.querySelector('.form-status');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!f.checkValidity()){
+        f.reportValidity();
+        status.className='form-status text-base font-medium text-raspberry';
+        status.textContent=formStrings.error_required;
+        return;
+      }
+      var d=new FormData(f);
+      var subject=formStrings.mail_subject_prefix+(d.get('firma')||d.get('name'));
+      var body=formStrings.mail_label_name+d.get('name')+'\n'+
+        formStrings.mail_label_company+(d.get('firma')||'-')+'\n'+
+        formStrings.mail_label_email+d.get('mail')+'\n'+
+        formStrings.mail_label_phone+d.get('tel')+'\n\n'+d.get('msg');
+      window.location.href='mailto:kontakt@mi-recruiting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+      status.className='form-status text-base font-medium text-navy';
+      status.textContent=formStrings.success_mailto;
+    });
+  });
+})();
+</script>
+</body>
+</html>
