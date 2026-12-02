@@ -95,6 +95,31 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
   main section.bg-navy::before,main section.bg-navy::after,.hero-pic .absolute.inset-0,.hero-pic img,main a.inline-flex.bg-sunflower,main section.bg-sunflower{animation:none!important}
 }
 </style>
+<style>
+/* ===== Nos partenaires / Unsere Partner ===== */
+[data-partners] .partner-slide{position:absolute;top:50%;left:50%;height:100%;width:min(88%,540px);margin:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(17,22,44,.1);border-radius:1rem;background:#fff;box-shadow:0 30px 60px -40px rgba(17,22,44,.45);transform:translate(-50%,-50%) scale(.86);opacity:0;transition:transform .75s cubic-bezier(.2,.7,.2,1),opacity .55s ease;pointer-events:none}
+[data-partners] .partner-slide img{display:block;flex:1 1 auto;min-height:0;width:100%;object-fit:contain;padding:1.75rem 1.75rem .5rem}
+[data-partners] .partner-slide.is-active{transform:translate(-50%,-50%) scale(1);opacity:1;z-index:2;pointer-events:auto}
+[data-partners] .partner-slide.is-prev{transform:translate(-168%,-50%) scale(.86);opacity:0;z-index:1}
+[data-partners] .partner-slide.is-next{transform:translate(68%,-50%) scale(.86);opacity:0;z-index:1}
+[data-partners] .partner-cap{padding:0 1.5rem 1.5rem;text-align:center;color:var(--color-navy);font-weight:600;font-size:.95rem;letter-spacing:.01em}
+[data-partners] .dot{height:.625rem;width:.625rem;border:0;border-radius:9999px;background:#c9ccd8;padding:0;cursor:pointer;transition:background-color .25s ease,transform .25s ease}
+[data-partners] .dot:hover{background:#9aa0b4}
+[data-partners] .dot[aria-pressed="true"]{background:var(--color-orange);transform:scale(1.3)}
+[data-partners] .dot:focus-visible{outline:2px solid var(--color-navy);outline-offset:3px}
+
+/* ===== Témoignages / Kundenstimmen ===== */
+.mf-marquee{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.mf-marquee::-webkit-scrollbar{display:none}
+.mf-track{display:flex;width:max-content}
+.mf-track:has(.mf-group + .mf-group){animation:mf-marquee-left 55s linear infinite;will-change:transform}
+.mf-track.reverse:has(.mf-group + .mf-group){animation-name:mf-marquee-right}
+.mf-group{display:flex;gap:1.25rem;padding-right:1.25rem}
+.mf-marquee:hover .mf-track,.mf-marquee:focus-within .mf-track{animation-play-state:paused}
+@keyframes mf-marquee-left{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes mf-marquee-right{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+@media (prefers-reduced-motion:reduce){.mf-track{animation:none!important}}
+</style>
 </head>
 <body class="bg-paper">
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-sunflower focus:px-4 focus:py-2 focus:font-semibold focus:text-navy">Aller au contenu</a>
@@ -106,6 +131,9 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
     </a>
 
     <nav class="hidden items-center gap-6 lg:flex" aria-label="Navigation principale">
+              <a href="ueber-uns.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
+          À propos
+        </a>
               <a href="unternehmen.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
           Entreprises
         </a>
@@ -117,9 +145,6 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
         </a>
               <a href="academy.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
           Moay Academy
-        </a>
-              <a href="ueber-uns.html"  class="navlink rounded px-1 py-2 font-medium text-ink hover:text-orange focus-visible:outline-2 focus-visible:outline-navy">
-          À propos
         </a>
           </nav>
 
@@ -150,6 +175,10 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
 
   <nav id="menu" class="hidden border-t border-line bg-paper lg:hidden" aria-label="Menu mobile">
     <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col py-3 text-lg">
+              <a href="ueber-uns.html"
+                      class="border-b border-line/70 py-3 font-medium text-ink">
+          À propos
+        </a>
               <a href="unternehmen.html"
                       class="border-b border-line/70 py-3 font-medium text-ink">
           Entreprises
@@ -165,10 +194,6 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
               <a href="academy.html"
                       class="border-b border-line/70 py-3 font-medium text-ink">
           Moay Academy
-        </a>
-              <a href="ueber-uns.html"
-                      class="border-b border-line/70 py-3 font-medium text-ink">
-          À propos
         </a>
             <a href="kontakt.html"
                   class="py-3 font-semibold text-navy">
@@ -188,7 +213,7 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
         <h2 class="mt-5 text-center text-xl font-semibold leading-relaxed text-white/90">Vous cherchez du personnel infirmier qualifié?<br>Vous êtes au bon endroit.</h2>
         <h2 class="mt-3 text-center text-xl font-semibold leading-relaxed text-white/80">Les soins ne connaissent pas de frontières – nous apportons des professionnels de santé internationaux en Allemagne.</h2>
         <div class="mt-7 flex flex-wrap justify-center gap-3">
-          <a class="inline-flex items-center justify-center rounded-full bg-sunflower px-6 py-3 font-semibold text-navy transition-colors hover:bg-orange hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#services">Découvrir les services</a>
+          <a class="inline-flex items-center justify-center rounded-full bg-sunflower px-6 py-3 font-semibold text-navy transition-colors hover:bg-orange hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="unternehmen.html">Découvrir les services</a>
         </div>
         <div class="mt-8 space-y-3 text-center text-lg leading-relaxed text-white/85">
           <h3 class="text-lg font-bold leading-relaxed text-white/85">La pénurie de main-d'œuvre qualifiée dans le système de santé allemand est alarmante:</h3>
@@ -202,99 +227,200 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
     </div>
   </section>
 
-<section id="services" class="py-16 sm:py-24">
+<section class="bg-paper py-16 sm:py-24">
   <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
-    <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance max-w-2xl">Notre offre de placement comprend :</h2>
-    <ul class="mt-8 flex flex-wrap gap-2.5">
-      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Infirmiers et infirmières</li>
-      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Médecins</li>
-      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Personnel médical spécialisé</li>
-      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Professionnels de la restauration et de l’hôtellerie</li>
-      <li class="rounded-full border border-line bg-white px-4 py-2 font-medium text-navy">Autres groupes professionnels</li>
-    </ul>
+    <p class="text-center font-display text-xs font-semibold uppercase tracking-[0.24em] text-orange">Réseau</p>
+    <h2 class="mt-3 text-center font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-4xl">Nos partenaires</h2>
+    <p class="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted">Des institutions et des entreprises reconnues nous accompagnent en Allemagne et en Europe.</p>
   </div>
-</section>
-
-<section class="bg-navy py-16 text-white sm:py-24">
-  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid gap-10 lg:grid-cols-12">
-    <div class="lg:col-span-6">
-      <h2 class="font-display text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl">D’ici 2035, il est prévu qu’il manque plus de 490 000 infirmières et infirmiers.</h2>
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8" data-partners>
+    <div class="relative mt-10 h-[240px] overflow-hidden sm:mt-12 sm:h-[340px]">
+      <figure class="partner-slide is-active">
+        <img src="images/partner1.jpeg" alt="Logo IHK" decoding="async">
+        <figcaption class="partner-cap">IHK</figcaption>
+      </figure>
+      <figure class="partner-slide is-next">
+        <img src="images/partner2.jpeg" alt="Logo DAK-Gesundheit" decoding="async">
+        <figcaption class="partner-cap">DAK-Gesundheit</figcaption>
+      </figure>
+      <figure class="partner-slide is-prev">
+        <img src="images/partner3.jpeg" alt="Logo Commerzbank" decoding="async">
+        <figcaption class="partner-cap">Commerzbank</figcaption>
+      </figure>
     </div>
-    <div class="space-y-5 text-lg leading-relaxed text-white/85 lg:col-span-6">
-      <p>La pénurie de main-d’œuvre qualifiée dans le système de santé allemand est alarmante.</p>
-      <p>Cette lacune ne peut être comblée par le seul personnel national.</p>
+    <div class="mt-6 flex justify-center gap-2">
+      <button type="button" class="dot" aria-pressed="true" aria-label="Image 1 sur 3"></button>
+      <button type="button" class="dot" aria-pressed="false" aria-label="Image 2 sur 3"></button>
+      <button type="button" class="dot" aria-pressed="false" aria-label="Image 3 sur 3"></button>
     </div>
   </div>
 </section>
 
 <section class="bg-mist py-16 sm:py-24">
   <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
-    <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance max-w-2xl">Notre priorité</h2>
-    <div class="mt-10 grid gap-8 md:grid-cols-3">
-              <div class="border-t-4 border-orange pt-5">
-          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Sélection ciblée</h3>
-          <p class="mt-3 text-lg leading-relaxed text-ink">Nous veillons particulièrement aux compétences professionnelles et aux qualités personnelles des candidats.</p>
+    <p class="text-center font-display text-xs font-semibold uppercase tracking-[0.24em] text-navy/60">Témoignages</p>
+    <h2 class="mt-3 text-center font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-4xl">L'expérience de nos clients</h2>
+    <p class="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted">Histoires de réussite de nos clients</p>
+  </div>
+  <div class="mt-10 space-y-6">
+    <div class="mf-marquee">
+      <div class="mf-track">
+        <div class="mf-group">
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Je m'appelle Aziz, je viens de Tunisie et je suis une formation d'infirmier. Pendant longtemps, j'ai cherché une entreprise qui me soutienne – et grâce à MIRecruiting, j'ai enfin pu commencer ma formation. J'en suis très reconnaissant !&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">AZ</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Aziz B.</span>
+                <span class="block text-sm text-muted">Apprenti infirmier (Tunisie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;MI Recruiting est une entreprise très fiable et sérieuse, qui accompagne à chaque étape – même après l'arrivée en Allemagne. Mon expérience avec eux a été excellente ! Je peux la recommander à toute personne qui souhaite s'installer en Allemagne. Une équipe vraiment digne de confiance, engagée et professionnelle ! ❤️&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">FS</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Fida S.</span>
+                <span class="block text-sm text-muted">Infirmière en reconnaissance de diplôme (Tunisie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Un grand merci à Medical International Recruiting pour l'excellent accompagnement, le professionnalisme et le soutien tout au long du parcours. Une équipe sérieuse et engagée, toujours à l'écoute. Merci beaucoup, frère Selmet ! ❤️&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">HO</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Houcine</span>
+                <span class="block text-sm text-muted">Infirmier en reconnaissance de diplôme (Algérie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;J'ai eu une très bonne expérience avec Medical International Recruiting et je tiens particulièrement à remercier M. Selmet. Merci beaucoup pour cet excellent soutien et cet accompagnement professionnel ! ❤️&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">JI</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Jihane</span>
+                <span class="block text-sm text-muted">Infirmière en reconnaissance de diplôme (Maroc)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Je suis Karima, infirmière d'Algérie. Avec l'aide de MI Recruiting, j'ai pu réaliser mon rêve et travailler en Allemagne dans mon métier. Merci pour ce formidable soutien et pour la confiance accordée !&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">KA</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Karima</span>
+                <span class="block text-sm text-muted">Infirmière en reconnaissance de diplôme (Algérie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Bonjour ! Je suis Fatima, du Maroc, et je viens de terminer ma formation d'infirmière. Grâce à MIRecruiting, j'ai pu réaliser mon rêve et franchir une étape importante pour mon avenir professionnel. Je suis infiniment reconnaissante pour l'aide et le soutien reçus sur ce chemin. 💙&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">FE</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Fatima E.</span>
+                <span class="block text-sm text-muted">Apprentie infirmière (Maroc)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Je suis Asma, du Maroc, infirmière de profession. Grâce à MI Recruiting, j'ai atteint mon objectif – merci beaucoup pour ce formidable soutien !&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">AE</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Asma E.</span>
+                <span class="block text-sm text-muted">Infirmière en reconnaissance de diplôme (Maroc)</span>
+              </span>
+            </div>
+          </article>
         </div>
-              <div class="border-t-4 border-orange pt-5">
-          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Préparation linguistique</h3>
-          <p class="mt-3 text-lg leading-relaxed text-ink">Notre propre école de langues prépare les candidats à la vie professionnelle en Allemagne – jusqu’au niveau B2 minimum.</p>
+      </div>
+    </div>
+    <div class="mf-marquee">
+      <div class="mf-track reverse">
+        <div class="mf-group">
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Je suis Abdelkader, d'Algérie, et je suis une formation d'infirmier. Grâce à MIRecruiting, j'ai pu atteindre mon objectif – merci beaucoup pour ce formidable soutien !&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">AT</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Abdelkader T.</span>
+                <span class="block text-sm text-muted">Apprenti infirmier (Algérie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Je m'appelle Ismail, apprenti infirmier d'Algérie. Avec MI Recruiting, j'ai pu commencer ma formation avec succès.&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">IG</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Ismail Gh</span>
+                <span class="block text-sm text-muted">Apprenti infirmier (Algérie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Je remercie MI Recruiting de tout mon cœur : ils se sont vraiment beaucoup investis et m'ont beaucoup aidée. Mon expérience avec eux a été magnifique. Le rêve que j'attendais depuis si longtemps est enfin en train de se réaliser.&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">SA</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Sana</span>
+                <span class="block text-sm text-muted">Apprentie (Tunisie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Je suis très heureuse d'avoir rencontré MI Recruiting. Grâce à cette opportunité, je travaille aujourd'hui comme infirmière dans un grand hôpital de Rhénanie-du-Nord-Westphalie. J'en suis très reconnaissante et heureuse !&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">HA</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Hamida</span>
+                <span class="block text-sm text-muted">Infirmière en reconnaissance de diplôme (Algérie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;La collaboration a toujours été respectueuse et professionnelle. Quelques jours seulement après l'envoi de mon CV, le premier entretien a eu lieu. J'ai aussi reçu des conseils et des recommandations utiles pour la préparation et l'entretien.&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">KM</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Kamel</span>
+                <span class="block text-sm text-muted">Apprenti infirmier (Algérie)</span>
+              </span>
+            </div>
+          </article>
+          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
+            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">«&nbsp;Avec le soutien de MI Recruiting, j'ai commencé ma formation d'infirmier et je suis très reconnaissant pour cette aide !&nbsp;»</blockquote>
+            <div class="mt-5 flex items-center gap-3">
+              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">AM</span>
+              <span class="block">
+                <span class="block text-sm font-semibold text-navy">Abdelkarim M.</span>
+                <span class="block text-sm text-muted">Apprenti infirmier (Maroc)</span>
+              </span>
+            </div>
+          </article>
         </div>
-              <div class="border-t-4 border-orange pt-5">
-          <h3 class="font-display text-xl font-semibold leading-snug text-navy">Intégration professionnelle</h3>
-          <p class="mt-3 text-lg leading-relaxed text-ink">Nous accompagnons de la reconnaissance des diplômes à l’arrivée, puis jusqu’à l’intégration dans le quotidien professionnel.</p>
-        </div>
-          </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="py-16 sm:py-24">
-  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
-    <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance max-w-2xl">Que souhaitez-vous faire ?</h2>
-    <div class="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-              <a href="unternehmen.html" class="group block  rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
-          <div class="overflow-hidden rounded-t-full bg-mist">
-            <img src="images/business.jpg" alt="Poignée de main entre deux professionnels" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
-          </div>
-          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Pour les entreprises</h3>
-          <p class="mt-2 leading-relaxed text-muted">Trouvez des professionnels et des apprentis. Nous gérons reconnaissance, visa et arrivée.</p>
-        </a>
-              <a href="bewerber.html" class="group block lg:mt-12 rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
-          <div class="overflow-hidden rounded-t-full bg-mist">
-            <img src="images/nurses-ward.jpg" alt="Infirmiers au chevet d’un patient" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
-          </div>
-          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Pour les candidats</h3>
-          <p class="mt-2 leading-relaxed text-muted">Emploi ou apprentissage en Allemagne – nous vous accompagnons de la candidature à l’arrivée.</p>
-        </a>
-              <a href="aerzte.html" class="group block  rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
-          <div class="overflow-hidden rounded-t-full bg-mist">
-            <img src="images/doctors.png" alt="Équipe de médecins" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
-          </div>
-          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Médecins &amp; cliniques</h3>
-          <p class="mt-2 leading-relaxed text-muted">Recrutement de médecins étrangers pour les cliniques et les hôpitaux.</p>
-        </a>
-              <a href="academy.html" class="group block lg:mt-12 rounded-t-[999px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
-          <div class="overflow-hidden rounded-t-full bg-mist">
-            <img src="images/classroom.jpg" alt="Cours de langue en classe" class="aspect-[3/4] w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async">
-          </div>
-          <h3 class="font-display text-xl font-semibold leading-snug text-navy mt-5 group-hover:text-raspberry group-hover:underline">Moay Academy</h3>
-          <p class="mt-2 leading-relaxed text-muted">L’allemand de A1 à B2 – en présentiel en Algérie et en ligne.</p>
-        </a>
-          </div>
-  </div>
-</section>
-
-<section class="bg-sunflower py-16 sm:py-20">
-  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 grid items-center gap-8 md:grid-cols-12">
-    <div class="md:col-span-7">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance">Vous avez des questions ou des souhaits spécifiques ?</h2>
-      <p class="text-lg leading-relaxed text-navy/90 mt-4 max-w-prose">Faites-nous part de vos besoins en personnel et nous vous contacterons rapidement avec des solutions sur mesure.</p>
-    </div>
-    <div class="flex flex-wrap gap-3 md:col-span-5 md:justify-end">
-      <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy" href="kontakt.html">Nous contacter</a>
-      <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 border-2 border-navy text-navy hover:bg-navy hover:text-white focus-visible:outline-navy" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer class="bg-navy text-white/85">
@@ -326,15 +452,6 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
     </div>
   </div>
 
-  <div class="border-t border-white/15">
-    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-col gap-3 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
-      <p>© <span id="year">2026</span> MI Recruiting · Propriétaire : Mohammed Selmet</p>
-      <p class="flex gap-5">
-        <a class="hover:text-sunflower" href="impressum.html">Impressum</a>
-        <a class="hover:text-sunflower" href="datenschutz.html">Confidentialité</a>
-      </p>
-    </div>
-  </div>
 </footer>
 
 <script>
@@ -422,6 +539,47 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
     });
   });
   document.querySelectorAll('footer > div').forEach(function(f){add(f,0);});
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.mf-track').forEach(function(track){
+    var group=track.querySelector('.mf-group');
+    if(!group) return;
+    var clone=group.cloneNode(true);
+    clone.setAttribute('aria-hidden','true');
+    Array.prototype.forEach.call(clone.querySelectorAll('a,button,input,select,textarea'),function(el){el.setAttribute('tabindex','-1');});
+    track.appendChild(clone);
+  });
+
+  var root=document.querySelector('[data-partners]');
+  if(!root) return;
+  var slides=root.querySelectorAll('.partner-slide');
+  var dots=root.querySelectorAll('.dot');
+  if(slides.length<2) return;
+  var n=slides.length,i=0,timer=null;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function render(){
+    Array.prototype.forEach.call(slides,function(s){s.classList.remove('is-active','is-prev','is-next');});
+    slides[i].classList.add('is-active');
+    slides[(i+1)%n].classList.add('is-next');
+    slides[(i+n-1)%n].classList.add('is-prev');
+    Array.prototype.forEach.call(dots,function(d,k){d.setAttribute('aria-pressed',k===i?'true':'false');});
+  }
+  function go(k){i=(k+n)%n;render();}
+  function start(){if(reduce||timer)return;timer=setInterval(function(){go(i+1);},4500);}
+  function stop(){if(timer){clearInterval(timer);timer=null;}}
+
+  Array.prototype.forEach.call(dots,function(d,k){
+    d.addEventListener('click',function(){go(k);stop();start();});
+  });
+  root.addEventListener('mouseenter',stop);
+  root.addEventListener('mouseleave',start);
+  root.addEventListener('focusin',stop);
+  root.addEventListener('focusout',start);
+  render();
+  start();
 })();
 </script>
 </body>
