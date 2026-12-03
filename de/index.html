@@ -48,12 +48,12 @@ body{background:#fff}
 </style>
 <style>
 /* ===== Nos partenaires / Unsere Partner ===== */
-[data-partners] .partner-slide{position:absolute;top:50%;left:50%;height:100%;width:min(88%,540px);margin:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(17,22,44,.1);border-radius:1rem;background:#fff;box-shadow:0 30px 60px -40px rgba(17,22,44,.45);transform:translate(-50%,-50%) scale(.86);opacity:0;transition:transform .75s cubic-bezier(.2,.7,.2,1),opacity .55s ease;pointer-events:none}
-[data-partners] .partner-slide img{display:block;flex:1 1 auto;min-height:0;width:100%;object-fit:contain;padding:1.75rem 1.75rem .5rem}
+[data-partners] .partner-slide{position:absolute;top:50%;left:50%;height:100%;width:min(82%,400px);margin:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(17,22,44,.1);border-radius:1rem;background:#fff;box-shadow:0 30px 60px -40px rgba(17,22,44,.45);transform:translate(-50%,-50%) scale(.86);opacity:0;transition:transform .75s cubic-bezier(.2,.7,.2,1),opacity .55s ease;pointer-events:none}
+[data-partners] .partner-slide img{display:block;flex:1 1 auto;min-height:0;width:100%;object-fit:contain;padding:1.25rem 2.25rem .35rem}
 [data-partners] .partner-slide.is-active{transform:translate(-50%,-50%) scale(1);opacity:1;z-index:2;pointer-events:auto}
 [data-partners] .partner-slide.is-prev{transform:translate(-168%,-50%) scale(.86);opacity:0;z-index:1}
 [data-partners] .partner-slide.is-next{transform:translate(68%,-50%) scale(.86);opacity:0;z-index:1}
-[data-partners] .partner-cap{padding:0 1.5rem 1.5rem;text-align:center;color:var(--color-navy);font-weight:600;font-size:.95rem;letter-spacing:.01em}
+[data-partners] .partner-cap{padding:0 1.25rem 1.15rem;text-align:center;color:var(--color-navy);font-weight:600;font-size:1.05rem;letter-spacing:.01em}
 [data-partners] .dot{height:.625rem;width:.625rem;border:0;border-radius:9999px;background:#c9ccd8;padding:0;cursor:pointer;transition:background-color .25s ease,transform .25s ease}
 [data-partners] .dot:hover{background:#9aa0b4}
 [data-partners] .dot[aria-pressed="true"]{background:var(--color-orange);transform:scale(1.3)}
@@ -64,11 +64,9 @@ body{background:#fff}
 .mf-marquee::-webkit-scrollbar{display:none}
 .mf-track{display:flex;width:max-content}
 .mf-track:has(.mf-group + .mf-group){animation:mf-marquee-left 55s linear infinite;will-change:transform}
-.mf-track.reverse:has(.mf-group + .mf-group){animation-name:mf-marquee-right}
 .mf-group{display:flex;gap:1.25rem;padding-right:1.25rem}
 .mf-marquee:hover .mf-track,.mf-marquee:focus-within .mf-track{animation-play-state:paused}
 @keyframes mf-marquee-left{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
-@keyframes mf-marquee-right{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
 @media (prefers-reduced-motion:reduce){.mf-track{animation:none!important}}
 </style>
 </head>
@@ -182,11 +180,11 @@ body{background:#fff}
 <section class="bg-paper py-16 sm:py-24">
   <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
     <p class="text-center font-display text-xs font-semibold uppercase tracking-[0.24em] text-orange">Netzwerk</p>
-    <h2 class="mt-3 text-center font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-4xl">Unsere Partner</h2>
+    <h2 class="mt-3 text-center font-display text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl">Unsere Partner</h2>
     <p class="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted">Renommierte Institutionen und Unternehmen begleiten uns – in Deutschland und in Europa.</p>
   </div>
   <div class="mx-auto w-full max-w-6xl px-5 sm:px-8" data-partners>
-    <div class="relative mt-10 h-[240px] overflow-hidden sm:mt-12 sm:h-[340px]">
+    <div class="relative mt-10 h-[190px] overflow-hidden sm:mt-12 sm:h-[230px]">
       <figure class="partner-slide is-active">
         <img src="../images/partner1.jpeg" alt="Logo IHK" decoding="async">
         <figcaption class="partner-cap">IHK</figcaption>
@@ -214,7 +212,7 @@ body{background:#fff}
     <h2 class="mt-3 text-center font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-4xl">Erfahrungen unserer Klienten</h2>
     <p class="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted">Erfolgsgeschichten unserer Klienten</p>
   </div>
-  <div class="mt-10 space-y-6">
+  <div class="mt-10">
     <div class="mf-marquee">
       <div class="mf-track">
         <div class="mf-group">
@@ -292,78 +290,6 @@ body{background:#fff}
               <span class="block">
                 <span class="block text-sm font-semibold text-navy">Asma E.</span>
                 <span class="block text-sm text-muted">Pflegefachkraft in Anerkennung (Marokko)</span>
-              </span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-    <div class="mf-marquee">
-      <div class="mf-track reverse">
-        <div class="mf-group">
-          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
-            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
-            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">„Ich bin Abdelkader aus Algerien und mache eine Ausbildung zum Pflegefachmann. Dank MIRecruiting konnte ich mein Ziel erreichen – vielen Dank für die tolle Unterstützung!“</blockquote>
-            <div class="mt-5 flex items-center gap-3">
-              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">AT</span>
-              <span class="block">
-                <span class="block text-sm font-semibold text-navy">Abdelkader T.</span>
-                <span class="block text-sm text-muted">Auszubildender zum Pflegefachmann (Algerien)</span>
-              </span>
-            </div>
-          </article>
-          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
-            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
-            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">„Mein Name ist Ismail, Auszubildender zum Pflegefachmann aus Algerien. Mit MI Recruiting habe ich meine Ausbildung erfolgreich starten können.“</blockquote>
-            <div class="mt-5 flex items-center gap-3">
-              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">IG</span>
-              <span class="block">
-                <span class="block text-sm font-semibold text-navy">Ismail Gh</span>
-                <span class="block text-sm text-muted">Auszubildender zum Pflegefachmann (Algerien)</span>
-              </span>
-            </div>
-          </article>
-          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
-            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
-            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">„Ich danke MI Recruiting von ganzem Herzen, Sie haben sich wirklich sehr bemüht und mir sehr geholfen. Meine Erfahrung mit Ihnen war wunderschön. Der Traum, auf den ich so lange gewartet habe, ist endlich dabei, Wirklichkeit zu werden.“</blockquote>
-            <div class="mt-5 flex items-center gap-3">
-              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">SA</span>
-              <span class="block">
-                <span class="block text-sm font-semibold text-navy">Sana</span>
-                <span class="block text-sm text-muted">Auszubildende (Tunesien)</span>
-              </span>
-            </div>
-          </article>
-          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
-            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
-            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">„Ich freue mich sehr, dass ich MI Recruiting kennengelernt habe. Durch diese Möglichkeit darf ich heute als Pflegefachfrau in einem großen Krankenhaus in Nordrhein-Westfalen arbeiten. Dafür bin ich sehr dankbar und glücklich!“</blockquote>
-            <div class="mt-5 flex items-center gap-3">
-              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">HA</span>
-              <span class="block">
-                <span class="block text-sm font-semibold text-navy">Hamida</span>
-                <span class="block text-sm text-muted">Pflegefachfrau in Anerkennung (Algerien)</span>
-              </span>
-            </div>
-          </article>
-          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
-            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
-            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">„Die Zusammenarbeit war stets respektvoll und professionell. Bereits wenige Tage nach dem Versand meines Lebenslaufs fand das erste Vorstellungsgespräch statt. Außerdem erhielt ich hilfreiche Tipps und Empfehlungen zur Vorbereitung und das Gespräch.“</blockquote>
-            <div class="mt-5 flex items-center gap-3">
-              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">KM</span>
-              <span class="block">
-                <span class="block text-sm font-semibold text-navy">Kamel</span>
-                <span class="block text-sm text-muted">Auszubildender zum Pflegefachmann (Algerien)</span>
-              </span>
-            </div>
-          </article>
-          <article class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-6 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(320px,32vw,620px)]">
-            <p class="text-sunflower tracking-[0.2em]" aria-hidden="true">★★★★★</p>
-            <blockquote class="mt-3 text-sm leading-relaxed text-ink sm:text-base">„Mit der Unterstützung von MI Recruiting habe ich meine Ausbildung zum Pflegefachmann begonnen und bin sehr dankbar für die Hilfe!“</blockquote>
-            <div class="mt-5 flex items-center gap-3">
-              <span class="grid size-10 shrink-0 place-items-center rounded-full bg-navy text-sm font-semibold text-white" aria-hidden="true">AM</span>
-              <span class="block">
-                <span class="block text-sm font-semibold text-navy">Abdelkarim M.</span>
-                <span class="block text-sm text-muted">Auszubildender zum Pflegefachmann (Marokko)</span>
               </span>
             </div>
           </article>
