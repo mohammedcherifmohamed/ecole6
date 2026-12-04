@@ -35,6 +35,12 @@ body{background:#fff}
   @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
   @keyframes grow{from{clip-path:inset(35% 0 0 0);opacity:0}to{clip-path:inset(0 0 0 0);opacity:1}}
   @media (prefers-reduced-motion:reduce){.rise,.hero-pic{animation:none}}
+  @keyframes hero-slide{0%{opacity:0}6%{opacity:1}30%{opacity:1}36%{opacity:0}100%{opacity:0}}
+  .hero-slide{position:absolute;top:0;left:0;height:100%;width:100%;object-fit:cover;object-position:center;opacity:0;animation:hero-slide 18s linear infinite}
+  .hero-slide:first-child{opacity:1}
+  .hero-slide:nth-child(2){animation-delay:6s}
+  .hero-slide:nth-child(3){animation-delay:12s}
+  @media (prefers-reduced-motion:reduce){.hero-slide{animation:none}}
   .legal{overflow-wrap:anywhere;hyphens:auto}
   .legal h2{font-family:var(--font-display);font-weight:700;font-size:1.6rem;line-height:1.2;color:var(--color-navy);margin-top:3rem}
   .legal h3{font-weight:700;font-size:1.15rem;color:var(--color-ink);margin-top:1.75rem}
@@ -131,7 +137,9 @@ body{background:#fff}
 
 <main id="main">
   <section class="relative isolate overflow-hidden bg-navy text-white">
-    <img src="../images/nurses-team.png" alt="Pflegekräfte mit Mundschutz im Gespräch" class="absolute inset-0 h-full w-full object-cover object-center" decoding="async">
+    <img src="../images/nurses-team.png" alt="Pflegekräfte mit Mundschutz im Gespräch" class="hero-slide" decoding="async">
+    <img src="../images/image1.jpeg" alt="" class="hero-slide" decoding="async">
+    <img src="../images/image2.jpeg" alt="" class="hero-slide" decoding="async">
     <div class="absolute inset-0 bg-gradient-to-br from-navy-deep/95 via-navy/85 to-navy/60" aria-hidden="true"></div>
     <div class="relative mx-auto w-full max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
       <div class="rise max-w-2xl">
