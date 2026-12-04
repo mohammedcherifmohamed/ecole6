@@ -52,8 +52,12 @@ body{background:#fff}
 
 <header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
   <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex h-16 items-center justify-between gap-6">
-    <a href="index.html" class="flex shrink-0 items-center rounded focus-visible:outline-2 focus-visible:outline-navy" aria-label="MI Recruiting">
-      <img src="../images/logo.jpeg" alt="MI Recruiting" class="h-11 sm:h-12 w-auto object-contain">
+    <a href="index.html" class="flex min-w-0 items-center gap-2.5 rounded focus-visible:outline-2 focus-visible:outline-navy" aria-label="MI Recruiting">
+      <img src="../images/logo2.jpeg" alt="MI Recruiting" class="h-10 w-auto shrink-0 object-contain sm:h-12">
+      <div class="flex min-w-0 flex-col">
+        <span class="font-display text-base font-bold tracking-[0.14em] text-navy sm:text-xl">MI Recruiting</span>
+        <p class="text-[10px] leading-snug text-muted sm:text-[11px] lg:hidden xl:block">Medical International Recruiting - The Way to Germany</p>
+      </div>
     </a>
 
     <nav class="hidden items-center gap-6 lg:flex" aria-label="Hauptnavigation">
@@ -144,7 +148,7 @@ body{background:#fff}
         <p><strong>MI Recruiting</strong></p>
         <p>Rechtsform: Einzelunternehmen<br>Inhaber: Mohammed Selmet<br>Adresse: Arthur Gruber Str 74, 71065 Sindelfingen, Deutschland<br><strong>Wirtschafts-Identifikationsnummer nach § 139c AO:</strong> DE466421080</p>
         <h2>Kontakt</h2>
-        <p>Telefon: +49 (0)15511311390<br>E-Mail: <a href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a><br>Website: www.mi-recruiting.com</p>
+        <p>Telefon: +49 221 67058002<br>E-Mail: <a href="mailto:info@mi-recruiting.com">info@mi-recruiting.com</a><br>Website: www.mi-recruiting.com</p>
         <h2>EU-Streitschlichtung</h2>
         <p>Die Europäische Kommission stellt eine Plattform zur <strong>Online-Streitbeilegung (OS)</strong> bereit: <a href="https://ec.europa.eu/consumers/odr" rel="noopener">https://ec.europa.eu/consumers/odr</a><br>Unsere E-Mail-Adresse finden Sie oben im Impressum.</p>
         <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
@@ -177,8 +181,8 @@ body{background:#fff}
     <div class="md:col-span-4">
       <p class="font-semibold text-white">Kontakt</p>
       <ul class="mt-3 space-y-2">
-        <li><a class="hover:text-sunflower" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></li>
-        <li><a class="hover:text-sunflower" href="tel:+4915511311390">+49 15511311390</a></li>
+        <li><a class="hover:text-sunflower" href="mailto:info@mi-recruiting.com">info@mi-recruiting.com</a></li>
+        <li><a class="hover:text-sunflower" href="tel:+4922167058002">+49 221 67058002</a></li>
         <li>Arthur Gruber Str 74, 71065 Sindelfingen</li>
       </ul>
     </div>
@@ -221,7 +225,7 @@ body{background:#fff}
         formStrings.mail_label_company+(d.get('firma')||'-')+'\n'+
         formStrings.mail_label_email+d.get('mail')+'\n'+
         formStrings.mail_label_phone+d.get('tel')+'\n\n'+d.get('msg');
-      window.location.href='mailto:kontakt@mi-recruiting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+      window.location.href='mailto:info@mi-recruiting.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
       status.className='form-status text-base font-medium text-navy';
       status.textContent=formStrings.success_mailto;
     });
