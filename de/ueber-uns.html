@@ -11,6 +11,15 @@
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{background:#fff}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* ===== Galerie témoignages / Testimonial-Galerie ===== */
+.mf-marquee{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.mf-marquee::-webkit-scrollbar{display:none}
+.mf-track{display:flex;width:max-content}
+.mf-track:has(.mf-group + .mf-group){animation:mf-marquee-left 110s linear infinite;will-change:transform}
+.mf-group{display:flex;gap:1.25rem;padding-right:1.25rem}
+.mf-marquee:hover .mf-track,.mf-marquee:focus-within .mf-track{animation-play-state:paused}
+@keyframes mf-marquee-left{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media (prefers-reduced-motion:reduce){.mf-track{animation:none!important}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.4"></script>
 <style type="text/tailwindcss">
@@ -160,6 +169,52 @@ body{background:#fff}
     </div>
   </div>
 </section>
+
+<section class="overflow-hidden bg-mist py-16 sm:py-24">
+  <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
+    <p class="text-center font-display text-xs font-semibold uppercase tracking-[0.24em] text-navy/60">Unsere Kandidaten</p>
+    <h2 class="mt-3 text-center font-display text-3xl font-bold leading-tight tracking-tight text-navy sm:text-4xl">Sie vertrauen uns</h2>
+    <p class="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted">Von der Ankunft in Deutschland bis zur erfolgreichen Integration.</p>
+  </div>
+  <div class="mt-10">
+    <div class="mf-marquee">
+      <div class="mf-track">
+        <div class="mf-group">
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial1.jpeg" alt="MI-Recruiting-Kandidat ankommend am Flughafen in Deutschland" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial2.jpeg" alt="Kandidaten mit Gepäck nach ihrer Ankunft in Deutschland" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial3.jpeg" alt="Neue Kandidaten bereit, ihr Berufsleben in Deutschland zu beginnen" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial4.jpeg" alt="Reisepass mit deutschem Visum, dank MI Recruiting erhalten" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial5.jpeg" alt="Deutsches Visum im Reisepass eines Kandidaten" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial6.jpeg" alt="Kandidat zeigt sein deutsches Visum vor der Abreise" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial7.jpeg" alt="Kandidat am Flughafen mit seinem Gepäck für Deutschland" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial8.jpeg" alt="Kandidat vor der deutschen Botschaft mit seinem Reisepass" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial9.jpeg" alt="Reisepass mit deutschem Visum – neuer Start in Deutschland" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+          <figure class="w-[280px] shrink-0 rounded-2xl border border-line/70 bg-paper p-3 shadow-[0_18px_36px_-30px_rgba(17,22,44,.5)] sm:w-[clamp(300px,30vw,520px)]">
+            <img src="../images/testimonial10.jpeg" alt="Kandidat vor der Botschaft der Bundesrepublik Deutschland" class="h-52 w-full rounded-xl object-cover sm:h-64" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="bg-navy text-white/85">
@@ -188,6 +243,18 @@ body{background:#fff}
         <li><a class="hover:text-sunflower" href="tel:+4915511311390">+49 15511311390</a></li>
         <li>Arthur Gruber Str 74, 71065 Sindelfingen</li>
       </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-white/10">
+    <div class="mx-auto w-full max-w-6xl px-5 sm:px-8 flex flex-wrap items-center justify-between gap-4 py-6">
+      <p class="text-sm font-semibold uppercase tracking-[0.22em] text-white/55">Folgen Sie uns</p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://www.facebook.com/share/1PwpEgQ2j4/" target="_blank" rel="noopener" aria-label="Facebook" class="grid size-11 place-items-center rounded-full border border-white/20 text-white/85 transition-colors hover:border-sunflower hover:bg-sunflower hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sunflower"><svg viewBox="0 0 512 512" class="size-[18px]" fill="currentColor" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+        <a href="https://www.linkedin.com/in/mi-recruiting-91968a453?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn" class="grid size-11 place-items-center rounded-full border border-white/20 text-white/85 transition-colors hover:border-sunflower hover:bg-sunflower hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sunflower"><svg viewBox="0 0 448 512" class="size-[18px]" fill="currentColor" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+        <a href="https://www.instagram.com/m.i.recruiting?hvrq=bmIzd3k1dTY3N2Y0" target="_blank" rel="noopener" aria-label="Instagram" class="grid size-11 place-items-center rounded-full border border-white/20 text-white/85 transition-colors hover:border-sunflower hover:bg-sunflower hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sunflower"><svg viewBox="0 0 448 512" class="size-[18px]" fill="currentColor" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+        <a href="https://www.tiktok.com/@medicalinternationalrecr?_r=1&_t=ZG-9Bx7SGrHTIF" target="_blank" rel="noopener" aria-label="TikTok" class="grid size-11 place-items-center rounded-full border border-white/20 text-white/85 transition-colors hover:border-sunflower hover:bg-sunflower hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sunflower"><svg viewBox="0 0 448 512" class="size-[18px]" fill="currentColor" aria-hidden="true"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A165.36,165.36,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg></a>
+      </div>
     </div>
   </div>
 
@@ -220,6 +287,19 @@ body{background:#fff}
       status.className='form-status text-base font-medium text-navy';
       status.textContent=formStrings.success_mailto;
     });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  document.querySelectorAll('.mf-track').forEach(function(track){
+    var group=track.querySelector('.mf-group');
+    if(!group) return;
+    var clone=group.cloneNode(true);
+    clone.setAttribute('aria-hidden','true');
+    Array.prototype.forEach.call(clone.querySelectorAll('a,button,input,select,textarea'),function(el){el.setAttribute('tabindex','-1');});
+    track.appendChild(clone);
   });
 })();
 </script>
